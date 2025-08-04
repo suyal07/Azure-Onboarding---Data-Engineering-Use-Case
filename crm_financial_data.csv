@@ -1,0 +1,1001 @@
+transaction_id,customer_id,customer_name,transaction_date,amount,currency,product_id,product_name,status,payment_method,region,notes,discount,category
+TRX001,CUST001,Mike Johnson,6/5/2024,0,,PROD001,API Access,cancelled,wire_transfer,,,55,Premium
+TRX002,CUST002,Mike Johnson,,99999999.99,JPY,PROD005,Cloud Storage,processing,bank_transfer,,Note P,8,Type B
+TRX003,CUST003,David Lee,2024-05-10,abc123,GBP,PROD004,API Access,,debit_card,Europe,Note J,57,Type A
+TRX004,CUST004,Emma Brown,20/1/2024,abc123,JPY,PROD006,,processing,,South America,Note F,91,Type A
+TRX005,CUST005,,8/3/2024,abc123,USD,PROD005,Cloud Storage,,credit card,North America,Note T,29,Type B
+TRX006,CUST006,Jane Doe,2024-13-19,abc123,CAD,PROD001,Premium Support,pending,,North America,Note T,87,
+TRX007,CUST007,Emma Brown,2024-13-10,0,CAD,PROD005,API Access,processing,debit_card,,Note I,6,Type B
+TRX008,CUST008,David Lee,20/5/2024,-3694.9,JPY,PROD004,Premium Support,failed,credit_card,Africa,Note Z,31,Premium
+TRX009,CUST009,Robert Taylor,10/12/2024,-2285.48,EUR,PROD002,Premium Support,failed,paypal,Africa,Note L,3,Type D
+TRX010,CUST010,Robert Taylor,2024-13-1,99999999.99,USD,PROD001,Software License,cancelled,paypal,South America,Note C,62,Type B
+TRX011,CUST011,John Smith,,4856.33,JPY,PROD003,Data Analytics,COMPLETED,wire_transfer,,Note W,46,Standard
+TRX012,CUST012,Sarah Williams,10/2/2024,abc123,,PROD006,Enterprise Suite,failed,debit_card,Europe,,87,Type C
+TRX013,CUST013,John Smith,20/6/2024,,,PROD004,,cancelled,,Europe,Note D,,Type C
+TRX014,CUST014,Emma Brown,2024-01-15,99999999.99,GBP,PROD006,Premium Support,pending,paypal,Africa,Note T,21,Type C
+TRX015,CUST015,Mike Johnson,18/4/2024,abc123,,,Data Analytics,cancelled,wire_transfer,Asia,Note C,97,
+TRX016,CUST016,David Lee,28/7/2024,,,PROD003,Software License,,,Europe,Note U,69,Standard
+TRX017,CUST017,Lisa Chen,,152.1,GBP,PROD004,Data Analytics,processing,debit_card,Africa,Note J,31,Standard
+TRX018,CUST018,Emma Brown,13/1/2024,99999999.99,USD,PROD004,Support Package,COMPLETED,bank_transfer,APAC,Note L,97,Standard
+TRX019,CUST019,Mike Johnson,,-555.54,CAD,PROD007,,failed,wire_transfer,APAC,Note L,42,Type A
+TRX020,CUST020,David Lee,2024-13-24,4180.45,EUR,PROD001,Support Package,failed,credit_card,,Note L,83,Standard
+TRX021,CUST021,,20/12/2024,abc123,JPY,PROD007,,failed,credit card,South America,Note R,43,Type C
+TRX022,CUST022,David Lee,,-3148.75,JPY,PROD002,Data Analytics,COMPLETED,credit card,Africa,Note B,55,Type D
+TRX023,CUST023,John Smith,2024-13-18,99999999.99,,PROD003,Enterprise Suite,cancelled,,,Note U,51,Standard
+TRX024,CUST024,David Lee,2024-09-10,0,GBP,PROD001,Cloud Storage,COMPLETED,credit_card,,Note K,94,Premium
+TRX025,CUST025,Sarah Williams,2024-05-18,99999999.99,USD,PROD004,API Access,failed,credit_card,,Note W,71,Standard
+TRX026,CUST026,Jane Doe,2024-04-12,abc123,USD,PROD006,Premium Support,,bank_transfer,Europe,Note W,86,Type D
+TRX027,CUST027,Sarah Williams,,99999999.99,JPY,PROD007,Premium Support,COMPLETED,credit_card,South America,Note Z,,Type B
+TRX028,CUST028,Jane Doe,2024-12-26,0,CAD,PROD007,,completed,credit_card,APAC,Note K,0,Type A
+TRX029,CUST029,Robert Taylor,2024-06-19,2136.8,AUD,PROD007,Premium Support,processing,,,Note M,72,Standard
+TRX030,CUST030,Robert Taylor,2024-06-08,4396.13,,PROD001,Software License,failed,credit card,South America,Note Q,54,Type C
+TRX031,CUST031,Emma Brown,2024-13-1,99999999.99,JPY,PROD003,,COMPLETED,debit_card,,Note N,64,Type C
+TRX032,CUST032,Robert Taylor,2024-08-22,1590.32,JPY,PROD004,Data Analytics,cancelled,wire_transfer,APAC,Note D,46,Type C
+TRX033,CUST033,David Lee,5/6/2024,0,AUD,PROD004,Premium Support,pending,credit card,North America,Note J,12,Premium
+TRX034,CUST034,Jane Doe,2024-13-1,,USD,PROD003,Data Analytics,completed,bank_transfer,North America,Note Q,80,Type D
+TRX035,CUST035,Sarah Williams,2024-13-2,4938.97,AUD,PROD005,Enterprise Suite,COMPLETED,debit_card,,,66,Type B
+TRX036,CUST036,Emma Brown,27/10/2024,-3912.15,EUR,PROD002,Support Package,failed,credit card,Asia,Note S,97,Type C
+TRX037,,Jane Doe,8/2/2024,0,USD,PROD001,Cloud Storage,completed,,,Note L,91,Type D
+TRX038,CUST038,Mike Johnson,4/6/2024,0,GBP,PROD002,Cloud Storage,pending,paypal,Europe,,81,Type C
+TRX039,CUST039,David Lee,2024-13-4,2507.82,CAD,PROD003,Cloud Storage,failed,debit_card,,Note K,29,Type D
+TRX040,CUST040,Lisa Chen,2024-13-3,,EUR,PROD002,Enterprise Suite,COMPLETED,debit_card,Europe,Note A,14,Type D
+TRX041,CUST041,Sarah Williams,2024-02-24,,GBP,PROD004,API Access,,bank_transfer,South America,Note G,56,Type D
+TRX042,CUST042,,2024-13-25,4026.04,USD,PROD004,,cancelled,debit_card,Europe,Note W,60,Type D
+TRX043,CUST043,Lisa Chen,5/10/2024,99999999.99,USD,PROD006,Software License,processing,debit_card,Europe,Note V,,Type D
+TRX044,CUST044,Sarah Williams,24/12/2024,99999999.99,CAD,PROD003,Premium Support,cancelled,debit_card,APAC,Note Q,67,Premium
+TRX045,CUST045,,2024-11-15,99999999.99,EUR,PROD001,Premium Support,failed,debit_card,South America,Note W,90,Type A
+TRX046,CUST046,John Smith,,abc123,AUD,PROD003,Enterprise Suite,pending,credit card,,Note V,49,Standard
+TRX047,CUST047,,2024-11-20,0,JPY,PROD003,API Access,,wire_transfer,,Note U,80,Type A
+TRX048,CUST048,John Smith,,99999999.99,GBP,PROD001,API Access,cancelled,bank_transfer,South America,,43,Standard
+TRX049,CUST049,,,4560.9,JPY,PROD005,Enterprise Suite,failed,wire_transfer,APAC,Note C,59,Type A
+TRX050,CUST050,Mike Johnson,2024-03-22,,AUD,PROD005,Data Analytics,,,,Note C,,Premium
+TRX051,CUST051,Mike Johnson,2024-04-18,abc123,GBP,PROD006,Software License,pending,bank_transfer,North America,Note M,,Type C
+TRX052,CUST052,Jane Doe,,0,CAD,,Enterprise Suite,failed,credit_card,North America,,8,Type C
+TRX053,CUST053,Robert Taylor,20/5/2024,,GBP,PROD006,Premium Support,,paypal,,Note Z,74,Premium
+TRX054,,Robert Taylor,2024-13-7,-2240.8,USD,PROD004,Data Analytics,completed,wire_transfer,Africa,Note D,81,Type C
+TRX055,CUST055,Robert Taylor,,99999999.99,JPY,PROD001,Software License,COMPLETED,credit card,Europe,Note F,,Type C
+TRX056,CUST056,Sarah Williams,2024-13-13,abc123,GBP,PROD005,Premium Support,processing,,Asia,Note O,78,Type A
+TRX057,CUST057,Jane Doe,3/7/2024,99999999.99,,PROD007,Enterprise Suite,processing,debit_card,APAC,Note N,64,
+TRX058,CUST058,Sarah Williams,12/8/2024,3446.41,JPY,PROD006,Software License,COMPLETED,wire_transfer,APAC,Note Y,33,Premium
+TRX059,CUST059,John Smith,2024-13-5,,GBP,PROD001,Data Analytics,pending,wire_transfer,North America,Note L,,Type D
+TRX060,,Jane Doe,2024-09-02,,JPY,PROD003,Premium Support,,paypal,APAC,Note M,,Type B
+TRX061,CUST061,Lisa Chen,2024-03-26,abc123,CAD,PROD004,API Access,cancelled,credit_card,APAC,,91,Type A
+TRX062,CUST062,Sarah Williams,2024-13-9,0,AUD,PROD003,Cloud Storage,failed,debit_card,South America,Note S,0,Type A
+TRX063,CUST063,Sarah Williams,,abc123,CAD,PROD002,Enterprise Suite,processing,,,Note D,36,Type D
+TRX064,CUST064,David Lee,2024-13-28,-2104.81,EUR,,Premium Support,cancelled,bank_transfer,APAC,Note Z,2,Type B
+TRX065,,,2024-13-23,99999999.99,EUR,PROD006,Support Package,COMPLETED,paypal,Africa,Note G,50,Type A
+TRX066,CUST066,,2024-05-06,abc123,USD,PROD003,Data Analytics,failed,debit_card,South America,Note W,34,Standard
+TRX067,CUST067,Mike Johnson,2024-09-07,-3419.19,EUR,PROD006,Cloud Storage,pending,bank_transfer,Africa,Note L,4,Standard
+TRX068,CUST068,David Lee,15/7/2024,,JPY,PROD007,Software License,completed,wire_transfer,,Note L,,Standard
+TRX069,CUST069,Sarah Williams,27/2/2024,99999999.99,EUR,PROD005,Enterprise Suite,,paypal,Asia,Note N,16,Standard
+TRX070,,Emma Brown,,99999999.99,USD,PROD002,Support Package,failed,,Europe,Note X,85,
+TRX071,CUST071,,2024-03-01,abc123,EUR,PROD001,Software License,COMPLETED,,Africa,,15,Type D
+TRX072,CUST072,Robert Taylor,2024-08-05,99999999.99,,PROD001,,COMPLETED,,Asia,Note P,,Type D
+TRX073,CUST073,Robert Taylor,11/9/2024,,GBP,,Data Analytics,,,South America,,60,Standard
+TRX074,CUST074,,2024-13-4,0,EUR,PROD006,Enterprise Suite,pending,,APAC,Note Y,37,Type D
+TRX075,CUST075,Robert Taylor,2024-05-11,-3362.72,JPY,,Data Analytics,completed,wire_transfer,Europe,Note P,89,Type A
+TRX076,CUST076,Lisa Chen,2024-13-6,3816.26,JPY,,Support Package,pending,credit card,Europe,,79,Type A
+TRX077,CUST077,David Lee,2024-13-18,99999999.99,GBP,PROD005,Cloud Storage,failed,credit_card,Africa,Note S,10,
+TRX078,CUST078,David Lee,2024-04-26,0,CAD,PROD001,,cancelled,credit card,Europe,Note Z,84,Type D
+TRX079,CUST079,Robert Taylor,,4737.94,AUD,PROD004,Support Package,COMPLETED,,Asia,Note F,8,
+TRX080,,,2024-13-2,99999999.99,,PROD001,Enterprise Suite,processing,paypal,,Note U,22,Type C
+TRX081,CUST081,Sarah Williams,2024-13-19,,GBP,,Premium Support,completed,credit card,Europe,Note B,19,Standard
+TRX082,CUST082,Jane Doe,2024-02-16,abc123,AUD,PROD001,,completed,debit_card,Africa,Note Y,,Type D
+TRX083,CUST083,David Lee,2024-13-16,0,JPY,PROD002,Enterprise Suite,completed,credit_card,Europe,Note H,6,Type A
+TRX084,,Emma Brown,2024-03-01,0,GBP,PROD004,Premium Support,COMPLETED,debit_card,North America,Note I,95,Type C
+TRX085,CUST085,,2024-13-24,3437.79,JPY,PROD002,Cloud Storage,completed,paypal,Europe,Note E,87,Premium
+TRX086,CUST086,Jane Doe,2024-03-14,-3359.48,CAD,,Software License,pending,credit card,North America,Note O,3,Type A
+TRX087,CUST087,Jane Doe,20/11/2024,99999999.99,USD,PROD001,Support Package,,bank_transfer,Europe,Note H,8,
+TRX088,CUST088,,2024-13-9,3037.74,JPY,,,processing,bank_transfer,Africa,Note X,70,Type D
+TRX089,CUST089,Jane Doe,11/12/2024,0,GBP,PROD007,Support Package,completed,credit card,,Note I,,
+TRX090,CUST090,Mike Johnson,2024-13-12,abc123,,PROD002,Enterprise Suite,,,Europe,Note D,23,Type B
+TRX091,CUST091,John Smith,2024-09-15,3589.79,EUR,PROD002,Data Analytics,completed,,,Note D,50,Premium
+TRX092,CUST092,Mike Johnson,17/10/2024,0,USD,PROD004,Support Package,failed,credit card,Asia,,35,Standard
+TRX093,CUST093,Sarah Williams,,99999999.99,JPY,PROD002,Software License,completed,wire_transfer,Asia,Note N,17,Standard
+TRX094,CUST094,Emma Brown,2024-13-27,99999999.99,,PROD007,Support Package,completed,credit_card,Europe,Note M,70,Type C
+TRX095,CUST095,,8/5/2024,2100.6,EUR,PROD006,,,debit_card,,Note W,66,Standard
+TRX096,CUST096,Jane Doe,,abc123,CAD,PROD002,Premium Support,COMPLETED,wire_transfer,North America,Note J,,Type D
+TRX097,CUST097,Robert Taylor,2024-13-2,,JPY,PROD003,Data Analytics,completed,credit_card,Europe,Note J,,Type B
+TRX098,CUST098,Robert Taylor,25/7/2024,,CAD,PROD002,Premium Support,COMPLETED,bank_transfer,APAC,Note K,16,Standard
+TRX099,CUST099,John Smith,2024-01-28,2432.4,AUD,,Cloud Storage,pending,paypal,APAC,Note N,8,Premium
+TRX100,CUST100,John Smith,2024-06-15,abc123,CAD,PROD002,Enterprise Suite,processing,credit card,Africa,Note G,65,Standard
+TRX101,CUST101,John Smith,21/1/2024,-1645.53,AUD,PROD006,,cancelled,,Europe,,,Premium
+TRX102,CUST102,Emma Brown,2024-13-1,0,AUD,PROD005,Support Package,COMPLETED,paypal,Europe,Note R,57,Type D
+TRX103,CUST103,Mike Johnson,20/10/2024,4483.28,USD,PROD003,Enterprise Suite,processing,bank_transfer,Europe,Note W,89,Premium
+TRX104,CUST104,Mike Johnson,2024-13-15,0,GBP,,Premium Support,,paypal,Europe,Note N,47,Standard
+TRX105,CUST105,John Smith,2024-03-14,4689.47,JPY,PROD007,Data Analytics,,debit_card,APAC,Note K,1,Premium
+TRX106,,Mike Johnson,,abc123,GBP,PROD005,Data Analytics,completed,debit_card,APAC,Note B,25,
+TRX107,CUST107,Lisa Chen,2024-13-15,1473.07,GBP,PROD003,Support Package,completed,bank_transfer,Africa,Note G,46,Type A
+TRX108,CUST108,Robert Taylor,2024-13-10,,JPY,PROD002,Software License,cancelled,bank_transfer,Asia,Note B,70,Premium
+TRX109,CUST109,Jane Doe,2024-13-3,,CAD,PROD006,Support Package,COMPLETED,credit card,Asia,Note B,82,Standard
+TRX110,CUST110,John Smith,2024-11-03,99999999.99,,PROD001,Enterprise Suite,COMPLETED,credit card,Europe,Note J,26,
+TRX014,CUST111,David Lee,12/5/2024,,JPY,PROD002,Premium Support,COMPLETED,debit_card,,Note I,80,Type B
+TRX112,CUST112,Jane Doe,2024-13-10,,,PROD003,Enterprise Suite,cancelled,credit_card,Asia,Note M,17,Standard
+TRX113,CUST113,Lisa Chen,2024-07-15,abc123,GBP,PROD006,Data Analytics,pending,credit card,APAC,Note L,73,Premium
+TRX114,CUST114,David Lee,2024-05-02,0,EUR,PROD006,Software License,pending,debit_card,Asia,Note R,68,
+TRX115,CUST115,David Lee,2024-13-12,,EUR,PROD003,Software License,,,North America,,25,Premium
+TRX116,CUST116,Robert Taylor,2024-13-12,,,,Cloud Storage,cancelled,paypal,Europe,Note X,39,Standard
+TRX117,CUST117,Sarah Williams,7/2/2024,,JPY,PROD004,Cloud Storage,cancelled,wire_transfer,North America,Note A,33,Type D
+TRX118,CUST118,Sarah Williams,2024-13-12,0,USD,PROD003,Enterprise Suite,COMPLETED,wire_transfer,,Note C,,Standard
+TRX119,CUST119,Lisa Chen,2024-07-13,-2525.6,EUR,PROD007,Software License,completed,bank_transfer,South America,Note S,31,Type D
+TRX120,CUST120,John Smith,2024-09-20,99999999.99,GBP,,Data Analytics,failed,bank_transfer,Africa,Note E,87,Type B
+TRX121,CUST121,Mike Johnson,28/9/2024,,EUR,PROD007,Support Package,processing,credit card,South America,Note C,4,Type A
+TRX122,CUST122,John Smith,2024-08-21,0,EUR,PROD001,Premium Support,,,Africa,,57,Type A
+TRX123,CUST123,John Smith,,0,,PROD002,API Access,processing,credit card,South America,Note U,22,Premium
+TRX124,CUST124,Emma Brown,2024-12-28,abc123,AUD,PROD005,API Access,pending,,Europe,Note Q,11,Type D
+TRX125,CUST125,David Lee,2024-03-23,,AUD,PROD002,,pending,,,Note S,82,Premium
+TRX126,CUST126,Lisa Chen,13/2/2024,abc123,GBP,,Premium Support,failed,credit card,South America,Note G,34,Premium
+TRX127,CUST127,David Lee,,99999999.99,JPY,PROD003,Software License,,paypal,Africa,Note E,38,Type D
+TRX128,CUST128,Emma Brown,2024-13-6,0,USD,,Enterprise Suite,COMPLETED,debit_card,South America,Note Z,42,Type C
+TRX129,CUST129,John Smith,2024-13-1,99999999.99,USD,PROD007,Premium Support,failed,wire_transfer,,Note U,19,Premium
+TRX130,CUST130,Jane Doe,2024-01-25,3995.4,,,Support Package,failed,credit card,APAC,Note E,58,Type D
+TRX131,CUST131,Lisa Chen,20/7/2024,abc123,AUD,PROD001,Software License,,debit_card,Africa,Note P,,Type C
+TRX132,CUST132,Robert Taylor,2024-03-11,,,PROD007,Support Package,pending,,Europe,Note N,,Type B
+TRX133,CUST133,Jane Doe,2024-13-5,abc123,EUR,PROD006,Software License,cancelled,bank_transfer,Africa,Note S,76,Standard
+TRX134,CUST134,Lisa Chen,2024-13-28,1988.13,AUD,PROD003,Software License,failed,credit card,Europe,Note B,68,Type D
+TRX135,CUST135,,2024-07-08,,,PROD003,,,paypal,APAC,Note H,44,
+TRX136,CUST136,David Lee,,0,CAD,,Software License,processing,wire_transfer,North America,Note V,56,Type A
+TRX137,CUST137,Sarah Williams,21/9/2024,99999999.99,,PROD003,Software License,COMPLETED,bank_transfer,North America,Note O,8,Type C
+TRX138,CUST138,Mike Johnson,,,,,Cloud Storage,processing,,Asia,Note W,46,Type A
+TRX139,CUST139,Mike Johnson,18/4/2024,,JPY,PROD003,Data Analytics,cancelled,paypal,APAC,Note M,,Type D
+TRX140,CUST140,,28/9/2024,-1103.48,JPY,,API Access,processing,bank_transfer,North America,Note F,29,Standard
+TRX141,CUST141,Sarah Williams,5/9/2024,-3653.81,CAD,,,failed,debit_card,South America,Note R,86,Premium
+TRX142,CUST142,John Smith,,99999999.99,,PROD004,API Access,completed,paypal,Europe,Note M,,Type D
+TRX143,CUST143,John Smith,2024-13-8,3583.19,EUR,PROD004,,pending,debit_card,Europe,Note X,76,
+TRX144,CUST144,David Lee,,-4562.31,JPY,PROD002,Cloud Storage,cancelled,,APAC,Note O,54,Type A
+TRX145,CUST145,Sarah Williams,2024-13-1,abc123,JPY,PROD002,Software License,processing,wire_transfer,Asia,Note A,36,Type A
+TRX146,CUST146,Sarah Williams,,abc123,EUR,PROD004,Premium Support,processing,credit card,,,19,Type B
+TRX147,CUST147,Lisa Chen,,99999999.99,JPY,PROD005,Software License,processing,paypal,Asia,Note O,76,
+TRX148,CUST148,John Smith,,-1362.04,GBP,PROD002,Cloud Storage,COMPLETED,bank_transfer,South America,Note K,22,Type B
+TRX149,,Emma Brown,2024-01-21,abc123,JPY,PROD004,,,credit card,Europe,Note V,,
+TRX150,CUST150,Sarah Williams,2024-01-20,3573.71,CAD,PROD006,API Access,completed,credit_card,APAC,Note V,67,Type B
+TRX151,,,2024-13-11,0,JPY,PROD002,API Access,cancelled,wire_transfer,Asia,Note W,64,Type C
+TRX152,CUST152,David Lee,2024-05-27,0,,PROD002,Premium Support,processing,credit_card,APAC,Note X,53,Type A
+TRX153,CUST153,David Lee,2024-09-11,abc123,JPY,PROD007,API Access,pending,wire_transfer,Africa,Note X,,
+TRX154,CUST154,,2024-13-26,abc123,JPY,PROD005,Support Package,processing,wire_transfer,Europe,Note X,48,Standard
+TRX155,CUST155,Mike Johnson,,1588.87,JPY,PROD004,Enterprise Suite,cancelled,debit_card,North America,Note G,37,
+TRX156,CUST156,Emma Brown,2024-06-28,abc123,JPY,PROD006,,pending,credit card,Africa,Note V,47,
+TRX157,CUST157,,23/4/2024,794.82,AUD,PROD007,Data Analytics,cancelled,paypal,South America,Note P,24,Standard
+TRX158,CUST158,John Smith,8/9/2024,1808.59,CAD,PROD003,Cloud Storage,pending,,Africa,Note N,34,Type A
+TRX159,CUST159,Mike Johnson,25/10/2024,-2687.87,CAD,PROD005,Premium Support,,debit_card,APAC,Note N,42,Type D
+TRX160,CUST160,Mike Johnson,2024-12-24,-4629.05,USD,PROD004,Enterprise Suite,COMPLETED,debit_card,APAC,Note V,85,Type D
+TRX161,CUST161,,2024-13-22,abc123,AUD,PROD005,Enterprise Suite,completed,paypal,Asia,Note Y,,Standard
+TRX162,CUST162,Robert Taylor,2024-02-01,99999999.99,USD,PROD007,,COMPLETED,,Asia,Note W,82,Type C
+TRX163,CUST163,Lisa Chen,,abc123,,PROD004,Cloud Storage,cancelled,wire_transfer,Europe,Note K,37,Type C
+TRX164,CUST164,Jane Doe,,99999999.99,EUR,PROD002,API Access,pending,credit card,Asia,Note Q,45,Type D
+TRX165,CUST165,Sarah Williams,9/1/2024,abc123,AUD,PROD001,Cloud Storage,cancelled,wire_transfer,Europe,Note C,4,Premium
+TRX166,CUST166,David Lee,2024-13-17,abc123,JPY,,,processing,credit_card,APAC,Note J,38,Type B
+TRX167,CUST167,Robert Taylor,,-3129.59,GBP,PROD003,API Access,cancelled,bank_transfer,Europe,Note E,,Standard
+TRX168,CUST168,David Lee,8/5/2024,99999999.99,EUR,PROD003,Enterprise Suite,completed,paypal,Africa,Note E,77,
+TRX169,CUST169,Sarah Williams,2024-05-22,-2883.89,CAD,PROD006,Data Analytics,completed,bank_transfer,Europe,Note M,33,Premium
+TRX170,CUST170,Emma Brown,2024-02-15,-1891.15,,PROD002,Support Package,,credit_card,Asia,Note T,88,Type C
+TRX171,CUST171,Lisa Chen,2024-13-25,,AUD,PROD001,Premium Support,,paypal,North America,Note F,47,Type D
+TRX172,CUST172,Jane Doe,,,JPY,PROD004,,COMPLETED,credit_card,South America,Note I,61,
+TRX173,CUST173,,,0,AUD,PROD003,Software License,failed,paypal,Asia,Note K,42,Premium
+TRX174,CUST174,David Lee,2024-11-05,4892.49,,PROD004,Premium Support,COMPLETED,credit_card,Africa,,60,Premium
+TRX175,CUST175,John Smith,6/5/2024,abc123,CAD,,Premium Support,pending,credit card,North America,Note O,69,Type C
+TRX176,CUST176,,2024-04-17,99999999.99,USD,PROD001,Premium Support,completed,credit_card,Asia,Note P,74,
+TRX177,CUST177,Sarah Williams,,1139.71,EUR,PROD002,Cloud Storage,failed,,South America,Note M,21,Type A
+TRX178,,,2024-07-27,-3319.37,,PROD007,Premium Support,cancelled,debit_card,Europe,Note F,28,
+TRX179,CUST179,Emma Brown,2024-04-27,99999999.99,USD,PROD005,Support Package,pending,wire_transfer,APAC,Note R,63,Standard
+TRX180,CUST180,Robert Taylor,2024-10-10,,EUR,PROD003,Enterprise Suite,failed,debit_card,South America,Note T,73,Standard
+TRX181,CUST181,Jane Doe,2024-13-24,,GBP,,Data Analytics,,wire_transfer,Europe,Note C,19,Premium
+TRX182,CUST182,Mike Johnson,2024-13-22,99999999.99,CAD,PROD007,,processing,credit_card,South America,,21,Type C
+TRX183,CUST183,Jane Doe,,0,,PROD005,Data Analytics,pending,credit card,APAC,Note J,96,Standard
+TRX184,,Mike Johnson,2024-13-15,2688.97,AUD,PROD003,Support Package,cancelled,bank_transfer,South America,Note J,,Type A
+TRX185,CUST185,Robert Taylor,,1711.69,GBP,PROD001,,pending,wire_transfer,South America,Note X,55,Type D
+TRX186,CUST186,Mike Johnson,2024-01-04,,GBP,PROD001,Software License,processing,,APAC,Note S,43,Standard
+TRX187,,Mike Johnson,2024-11-25,,USD,PROD002,Premium Support,,paypal,North America,,9,
+TRX188,CUST188,Lisa Chen,,,AUD,,Enterprise Suite,cancelled,wire_transfer,North America,Note Q,4,Type B
+TRX189,CUST189,Lisa Chen,2024-13-13,434.16,EUR,PROD003,Cloud Storage,failed,debit_card,Europe,Note B,40,Standard
+TRX190,CUST190,David Lee,2024-04-16,-3601.19,AUD,PROD001,Premium Support,failed,credit card,Europe,Note D,,Type C
+TRX191,CUST191,Lisa Chen,2024-09-12,4090.24,USD,PROD007,Support Package,processing,debit_card,,Note R,95,Type D
+TRX192,CUST192,David Lee,,,CAD,,Support Package,failed,,North America,Note P,28,Type B
+TRX193,CUST193,Emma Brown,,0,GBP,,Support Package,,credit card,South America,Note U,42,Premium
+TRX194,CUST194,Lisa Chen,5/1/2024,abc123,USD,,Data Analytics,completed,debit_card,Asia,Note T,34,Type D
+TRX195,CUST195,Mike Johnson,6/9/2024,abc123,GBP,PROD007,,cancelled,credit card,Africa,Note C,51,Type B
+TRX196,CUST196,Mike Johnson,2024-08-04,abc123,GBP,PROD007,Enterprise Suite,COMPLETED,credit_card,Europe,Note W,71,
+TRX197,CUST197,Robert Taylor,20/4/2024,,,PROD004,API Access,failed,debit_card,Africa,Note I,75,Type A
+TRX198,CUST198,Lisa Chen,21/10/2024,,GBP,PROD002,Data Analytics,completed,credit_card,APAC,Note I,,Type C
+TRX199,CUST199,Robert Taylor,,4391.73,AUD,PROD006,Support Package,cancelled,debit_card,North America,Note N,81,
+TRX200,CUST200,Lisa Chen,2024-13-28,0,CAD,PROD004,Software License,failed,credit_card,APAC,Note K,99,Type A
+TRX201,CUST201,John Smith,2024-13-1,,,PROD004,Support Package,COMPLETED,bank_transfer,Africa,Note W,,Standard
+TRX202,CUST202,John Smith,2024-08-06,,,PROD007,Support Package,cancelled,bank_transfer,Asia,Note R,52,Standard
+TRX203,CUST203,John Smith,2024-03-25,-2893.18,USD,PROD006,Data Analytics,failed,credit_card,North America,Note V,75,Premium
+TRX204,CUST204,Sarah Williams,,99999999.99,USD,,API Access,processing,bank_transfer,North America,Note J,74,Type A
+TRX205,CUST205,Sarah Williams,2024-13-5,,,PROD006,,processing,paypal,South America,Note F,81,Standard
+TRX206,CUST206,Sarah Williams,2024-13-21,-2950.07,,PROD004,Cloud Storage,pending,credit_card,South America,Note F,66,Premium
+TRX207,CUST207,Mike Johnson,,99999999.99,AUD,PROD002,Software License,pending,debit_card,,Note Q,15,Type D
+TRX208,CUST208,David Lee,16/10/2024,1877.13,CAD,PROD003,Cloud Storage,processing,credit card,Asia,Note Z,11,Type D
+TRX209,CUST209,Robert Taylor,2024-13-1,-3700.94,USD,PROD001,Cloud Storage,pending,,Europe,Note C,,Standard
+TRX210,CUST210,Sarah Williams,1/10/2024,abc123,JPY,PROD007,Support Package,,bank_transfer,APAC,Note H,47,Type B
+TRX211,CUST211,Lisa Chen,28/6/2024,99999999.99,JPY,PROD005,Premium Support,cancelled,,Asia,Note S,,
+TRX212,CUST212,John Smith,2024-13-5,1247.14,GBP,PROD002,Cloud Storage,COMPLETED,credit_card,Asia,Note H,,Type B
+TRX213,CUST213,John Smith,21/3/2024,,CAD,,Cloud Storage,COMPLETED,credit_card,Africa,Note D,56,Premium
+TRX214,,Sarah Williams,2024-13-17,99999999.99,EUR,PROD001,Data Analytics,completed,paypal,APAC,Note K,48,Type D
+TRX215,CUST215,Robert Taylor,2024-13-24,,EUR,,Software License,processing,paypal,Europe,Note M,68,Type C
+TRX216,CUST216,Jane Doe,2024-13-1,99999999.99,GBP,PROD003,Cloud Storage,,bank_transfer,North America,Note T,36,
+TRX217,CUST217,Lisa Chen,,,CAD,PROD005,Premium Support,processing,paypal,Europe,Note P,17,Type D
+TRX218,CUST218,Sarah Williams,2024-08-23,,AUD,PROD002,Cloud Storage,pending,credit card,APAC,Note F,,Type D
+TRX219,CUST219,Jane Doe,2024-02-05,,,PROD003,Support Package,processing,credit_card,Asia,Note F,8,Type D
+TRX220,CUST220,Sarah Williams,,,USD,PROD003,Software License,failed,wire_transfer,South America,Note T,42,
+TRX221,CUST221,Lisa Chen,2024-03-11,99999999.99,EUR,PROD006,Support Package,processing,credit_card,Asia,Note V,80,Type A
+TRX222,CUST222,Mike Johnson,17/7/2024,465.24,JPY,PROD007,Premium Support,,debit_card,Asia,Note I,31,Type A
+TRX223,CUST223,Jane Doe,,0,JPY,,Enterprise Suite,completed,debit_card,Europe,Note C,87,Type D
+TRX224,CUST224,Jane Doe,,0,EUR,PROD006,Enterprise Suite,failed,credit card,,Note L,68,Standard
+TRX225,CUST225,David Lee,2024-08-21,2417.33,GBP,PROD003,Enterprise Suite,,credit card,Africa,Note J,65,
+TRX226,CUST226,Lisa Chen,13/7/2024,-1645.38,EUR,PROD007,Support Package,COMPLETED,paypal,North America,Note X,15,Type A
+TRX227,CUST227,Lisa Chen,,99999999.99,CAD,PROD005,API Access,cancelled,credit card,APAC,Note W,,Type C
+TRX228,CUST228,David Lee,,-2868.36,JPY,PROD003,Cloud Storage,,wire_transfer,Europe,,55,Type C
+TRX229,CUST229,Sarah Williams,2024-03-14,1887.59,EUR,,Premium Support,cancelled,debit_card,South America,Note B,75,Type D
+TRX230,CUST230,Jane Doe,2024-13-11,0,JPY,PROD006,Software License,pending,paypal,Asia,Note L,59,Type D
+TRX231,CUST231,Sarah Williams,2024-04-01,621.48,CAD,PROD001,API Access,failed,credit_card,APAC,Note E,41,Type B
+TRX232,CUST232,Sarah Williams,2024-13-27,4267.34,,PROD006,,pending,,North America,Note D,29,Type D
+TRX233,CUST233,Emma Brown,2024-05-06,abc123,USD,PROD001,Support Package,pending,debit_card,North America,,46,Type B
+TRX021,,Lisa Chen,,0,GBP,PROD006,Cloud Storage,failed,debit_card,South America,Note I,83,Standard
+TRX235,CUST235,Jane Doe,,,EUR,PROD004,Enterprise Suite,pending,wire_transfer,North America,Note X,1,Type D
+TRX236,CUST236,Mike Johnson,23/5/2024,,CAD,PROD007,Support Package,pending,debit_card,,Note V,16,Type C
+TRX237,CUST237,Emma Brown,2024-13-10,abc123,,,API Access,cancelled,paypal,Asia,Note M,,Type D
+TRX238,CUST238,Lisa Chen,2024-13-19,abc123,EUR,PROD005,API Access,processing,wire_transfer,,Note N,51,Standard
+TRX239,CUST239,John Smith,23/8/2024,,EUR,PROD002,API Access,processing,credit_card,South America,Note S,60,Type B
+TRX240,CUST240,David Lee,5/4/2024,99999999.99,GBP,,Enterprise Suite,failed,credit_card,Europe,Note H,94,Type A
+TRX241,CUST241,Lisa Chen,8/3/2024,99999999.99,GBP,,Cloud Storage,COMPLETED,credit_card,Asia,Note Y,29,Premium
+TRX242,CUST242,Lisa Chen,,1719.6,USD,PROD003,Software License,,wire_transfer,South America,Note A,44,
+TRX243,CUST243,David Lee,5/3/2024,,JPY,PROD007,Cloud Storage,processing,bank_transfer,,Note P,24,
+TRX244,CUST244,Sarah Williams,2024-11-24,0,,PROD005,,cancelled,bank_transfer,Europe,Note G,61,Premium
+TRX245,CUST245,Robert Taylor,2024-08-23,abc123,JPY,PROD005,Cloud Storage,processing,paypal,Asia,Note U,,Standard
+TRX246,CUST246,John Smith,,-1876.15,CAD,PROD007,Enterprise Suite,COMPLETED,credit card,North America,Note R,18,Type B
+TRX247,CUST247,Sarah Williams,17/4/2024,-251.23,,PROD002,,cancelled,debit_card,North America,Note X,66,Type A
+TRX248,CUST248,Lisa Chen,12/9/2024,1908.74,,PROD003,Premium Support,pending,credit_card,Africa,Note S,50,Type C
+TRX249,CUST249,,2024-04-19,0,JPY,PROD003,Premium Support,COMPLETED,credit_card,Africa,Note F,47,
+TRX250,CUST250,Lisa Chen,2024-09-15,,AUD,,Cloud Storage,,credit card,Africa,Note J,30,Type D
+TRX251,CUST251,John Smith,,3413.94,EUR,PROD004,Data Analytics,cancelled,credit card,Africa,,60,
+TRX252,CUST252,Lisa Chen,2024-13-14,,USD,PROD006,Premium Support,COMPLETED,paypal,,Note B,,Standard
+TRX253,CUST253,Jane Doe,,abc123,CAD,PROD001,Data Analytics,completed,wire_transfer,Africa,Note N,77,
+TRX254,CUST254,,,2939.52,,PROD004,Data Analytics,processing,wire_transfer,Asia,Note Z,56,Premium
+TRX255,CUST255,David Lee,2/6/2024,-4032.35,CAD,PROD002,API Access,COMPLETED,,,Note X,77,Premium
+TRX256,CUST256,Mike Johnson,,0,,PROD007,Software License,failed,debit_card,Asia,Note E,,Type A
+TRX257,CUST257,Robert Taylor,2024-02-05,-4898.33,AUD,,API Access,,debit_card,Europe,Note X,18,Type D
+TRX258,CUST258,Mike Johnson,2024-11-21,99999999.99,USD,PROD002,Premium Support,failed,paypal,Europe,Note P,5,Type D
+TRX259,,John Smith,,-2244.69,USD,PROD006,Premium Support,failed,credit card,Africa,Note H,47,Standard
+TRX260,CUST260,,,abc123,AUD,PROD003,Premium Support,cancelled,,Africa,Note S,91,Type C
+TRX261,CUST261,Mike Johnson,,abc123,JPY,PROD003,Enterprise Suite,,bank_transfer,APAC,Note N,94,Type D
+TRX262,CUST262,Sarah Williams,5/4/2024,99999999.99,AUD,PROD004,Enterprise Suite,cancelled,credit_card,North America,Note M,49,Type A
+TRX263,CUST263,Lisa Chen,2024-07-05,0,USD,PROD003,Data Analytics,completed,wire_transfer,Europe,Note A,93,Type A
+TRX264,CUST264,David Lee,20/4/2024,-630.47,EUR,,API Access,,credit_card,South America,Note Q,39,Type C
+TRX265,CUST265,Jane Doe,2024-13-28,0,,PROD002,Software License,processing,wire_transfer,Europe,Note A,35,Type B
+TRX266,CUST266,Lisa Chen,,,CAD,PROD004,Cloud Storage,pending,credit card,,Note R,27,Type D
+TRX267,CUST267,Lisa Chen,2024-09-07,-3054.62,GBP,PROD004,Enterprise Suite,COMPLETED,,,Note K,35,Type B
+TRX268,CUST268,Emma Brown,2024-13-2,abc123,USD,,Support Package,,debit_card,,Note B,69,Type C
+TRX269,CUST269,Sarah Williams,,4433.71,AUD,PROD001,Software License,failed,wire_transfer,Asia,Note D,28,Standard
+TRX270,CUST270,Mike Johnson,2024-03-26,99999999.99,JPY,PROD003,Support Package,processing,credit card,South America,Note L,18,Type C
+TRX271,CUST271,Lisa Chen,14/3/2024,,USD,PROD003,Cloud Storage,pending,wire_transfer,,Note E,29,Type A
+TRX272,CUST272,Robert Taylor,2024-09-03,3777.01,AUD,PROD005,Data Analytics,failed,credit card,APAC,Note X,,Premium
+TRX273,CUST273,Robert Taylor,,-4289.45,USD,PROD001,Premium Support,cancelled,credit_card,Africa,Note R,48,Type D
+TRX212,CUST274,John Smith,2024-02-25,abc123,EUR,PROD002,Data Analytics,completed,paypal,Africa,Note I,39,
+TRX275,CUST275,Lisa Chen,,-3243.2,GBP,PROD005,Cloud Storage,processing,,,Note S,59,
+TRX276,,Emma Brown,6/7/2024,99999999.99,,PROD005,Premium Support,COMPLETED,debit_card,Asia,Note U,92,Type C
+TRX277,CUST277,John Smith,2/3/2024,-3514.94,GBP,PROD002,Cloud Storage,processing,bank_transfer,Asia,Note D,86,Standard
+TRX278,CUST278,John Smith,2024-08-24,99999999.99,EUR,PROD002,Data Analytics,,debit_card,APAC,Note V,79,
+TRX279,,Jane Doe,2024-13-9,abc123,,,Premium Support,pending,debit_card,,Note V,81,
+TRX280,CUST280,Jane Doe,2024-12-20,-2501.87,USD,PROD001,Data Analytics,cancelled,credit card,North America,,87,Type D
+TRX281,CUST281,,2024-08-01,,CAD,PROD007,Cloud Storage,completed,paypal,Africa,Note J,,Type A
+TRX282,CUST282,John Smith,2024-13-26,0,AUD,PROD007,Support Package,processing,credit card,South America,Note T,20,Type C
+TRX283,CUST283,Sarah Williams,,0,JPY,PROD004,Data Analytics,failed,credit_card,Africa,Note X,93,Type D
+TRX284,CUST284,Robert Taylor,20/1/2024,abc123,USD,PROD001,Premium Support,processing,debit_card,APAC,Note W,86,Premium
+TRX285,CUST285,Lisa Chen,2024-13-25,abc123,EUR,PROD005,API Access,,credit card,North America,,75,
+TRX286,,John Smith,2024-08-13,,USD,PROD003,Support Package,,credit card,South America,Note S,72,Type A
+TRX287,CUST287,David Lee,9/11/2024,abc123,,PROD004,Data Analytics,cancelled,,Europe,,58,
+TRX288,CUST288,John Smith,,0,EUR,PROD005,Software License,,credit card,Europe,Note R,99,Type A
+TRX289,CUST289,Lisa Chen,27/1/2024,,GBP,PROD001,Data Analytics,processing,paypal,Europe,Note L,90,Type B
+TRX290,CUST290,Emma Brown,2024-13-4,,AUD,PROD004,,,credit card,Africa,Note P,52,Type C
+TRX291,CUST291,Jane Doe,2024-13-16,,,PROD004,Data Analytics,processing,credit card,APAC,Note A,,Type A
+TRX292,CUST292,Robert Taylor,5/6/2024,,EUR,,API Access,processing,debit_card,Europe,Note O,,Premium
+TRX293,CUST293,Sarah Williams,24/11/2024,1151.89,USD,PROD006,Data Analytics,processing,debit_card,Africa,Note B,25,
+TRX294,CUST294,Lisa Chen,2024-13-10,abc123,JPY,PROD002,Cloud Storage,,credit card,APAC,Note A,13,Type C
+TRX051,CUST295,Emma Brown,7/2/2024,0,JPY,PROD005,Cloud Storage,pending,,Africa,Note R,17,Type D
+TRX296,CUST296,David Lee,2024-04-21,0,GBP,PROD004,Support Package,,bank_transfer,Africa,Note B,32,
+TRX297,CUST297,Jane Doe,,3962.68,AUD,PROD004,Software License,cancelled,credit_card,North America,Note Z,29,Premium
+TRX298,CUST298,,18/1/2024,abc123,GBP,PROD007,,completed,debit_card,Europe,Note U,1,Type D
+TRX299,CUST299,Emma Brown,,1741.46,GBP,PROD003,,failed,,Asia,Note Y,74,Type D
+TRX300,CUST300,Robert Taylor,2024-13-22,abc123,USD,PROD005,Premium Support,,credit card,North America,,99,Type B
+TRX301,CUST301,Emma Brown,2024-13-18,abc123,GBP,PROD002,API Access,pending,bank_transfer,APAC,,,Type D
+TRX302,CUST302,Lisa Chen,2024-10-04,99999999.99,CAD,PROD004,Support Package,,,North America,Note R,86,Type D
+TRX303,CUST303,John Smith,2024-13-23,0,EUR,PROD007,Data Analytics,failed,paypal,Asia,Note B,87,Standard
+TRX304,,,,-2800.39,USD,PROD004,Cloud Storage,completed,credit_card,APAC,Note M,83,Standard
+TRX305,,David Lee,21/5/2024,abc123,JPY,PROD003,API Access,cancelled,credit_card,APAC,Note O,83,Type D
+TRX306,CUST306,Jane Doe,2024-05-22,,AUD,PROD005,Cloud Storage,cancelled,paypal,,,16,Type C
+TRX307,,Lisa Chen,,2475.26,GBP,PROD001,Premium Support,pending,wire_transfer,South America,Note P,70,Type B
+TRX308,CUST308,Jane Doe,2024-13-11,99999999.99,,PROD006,Premium Support,COMPLETED,paypal,Asia,Note V,31,Type B
+TRX309,,Lisa Chen,2024-10-21,,JPY,PROD002,Data Analytics,failed,credit_card,Asia,Note C,86,Type C
+TRX310,CUST310,Mike Johnson,6/11/2024,0,AUD,PROD003,Premium Support,failed,wire_transfer,Europe,Note S,84,Premium
+TRX311,CUST311,Lisa Chen,2024-13-8,0,USD,PROD003,Premium Support,failed,wire_transfer,Asia,Note B,86,Type A
+TRX312,CUST312,Robert Taylor,2024-13-28,99999999.99,USD,PROD001,Premium Support,completed,credit card,Asia,Note F,60,Standard
+TRX313,CUST313,John Smith,5/1/2024,-2992.71,CAD,PROD005,Enterprise Suite,processing,credit_card,Asia,,71,Premium
+TRX314,CUST314,Sarah Williams,2024-09-15,0,,PROD003,Support Package,failed,bank_transfer,Asia,Note P,35,Type A
+TRX315,CUST315,Sarah Williams,2024-12-04,-3692.49,USD,PROD006,Cloud Storage,cancelled,credit_card,South America,Note C,7,
+TRX316,CUST316,Sarah Williams,,2052.15,EUR,PROD005,API Access,completed,credit card,South America,Note A,33,Type C
+TRX317,CUST317,John Smith,2024-04-21,-2962.18,GBP,PROD003,Software License,pending,credit_card,APAC,Note P,70,Premium
+TRX318,CUST318,Robert Taylor,26/11/2024,,CAD,PROD004,Premium Support,completed,debit_card,North America,Note H,29,Premium
+TRX319,CUST319,Mike Johnson,2024-03-16,0,AUD,PROD002,Data Analytics,,wire_transfer,North America,Note M,92,Type A
+TRX320,CUST320,John Smith,2024-13-4,,GBP,PROD001,Premium Support,COMPLETED,bank_transfer,Asia,Note I,81,Standard
+TRX321,CUST321,Mike Johnson,2024-06-19,-977.41,USD,PROD003,API Access,processing,debit_card,,Note O,37,Type B
+TRX322,CUST322,Robert Taylor,22/1/2024,-4863.84,AUD,PROD002,Premium Support,pending,,Asia,Note T,80,
+TRX323,CUST323,Jane Doe,2024-13-3,abc123,GBP,PROD002,Support Package,,wire_transfer,APAC,,,Type B
+TRX324,CUST324,Jane Doe,,-169.19,USD,PROD002,Cloud Storage,pending,wire_transfer,APAC,Note X,4,Type B
+TRX325,CUST325,Sarah Williams,2024-13-5,4952.58,CAD,PROD002,Data Analytics,failed,credit_card,,Note P,14,Type D
+TRX326,CUST326,Emma Brown,,99999999.99,AUD,PROD003,API Access,COMPLETED,paypal,Asia,Note Z,39,Standard
+TRX327,CUST327,John Smith,2024-03-16,abc123,CAD,PROD007,Support Package,,credit card,North America,Note L,36,Type A
+TRX328,CUST328,Lisa Chen,,240.64,USD,PROD001,Software License,COMPLETED,credit_card,Africa,Note M,57,Standard
+TRX329,CUST329,David Lee,9/2/2024,99999999.99,JPY,PROD002,Enterprise Suite,COMPLETED,paypal,Asia,Note C,,Type A
+TRX330,CUST330,Lisa Chen,2024-09-26,-1172.67,,PROD007,,cancelled,credit card,Asia,Note S,,Type D
+TRX331,CUST331,Mike Johnson,,abc123,EUR,PROD006,Software License,processing,debit_card,APAC,Note U,82,Standard
+TRX332,CUST332,Jane Doe,,,JPY,PROD001,Cloud Storage,pending,wire_transfer,,Note C,85,Premium
+TRX333,CUST333,Robert Taylor,1/5/2024,,,PROD005,Data Analytics,,credit card,North America,Note G,31,Premium
+TRX334,,Sarah Williams,26/10/2024,,AUD,PROD002,API Access,,credit_card,South America,Note H,8,Standard
+TRX335,CUST335,Emma Brown,2024-13-2,99999999.99,,PROD002,Premium Support,COMPLETED,,Europe,Note G,26,
+TRX336,CUST336,Lisa Chen,2024-07-12,1060.18,USD,PROD005,Cloud Storage,completed,credit card,,Note J,91,Type C
+TRX337,CUST337,John Smith,2024-13-15,abc123,GBP,PROD006,Enterprise Suite,pending,,APAC,Note I,41,Type C
+TRX196,CUST338,John Smith,2024-01-10,-4587.98,AUD,PROD002,Software License,pending,paypal,Africa,Note J,1,
+TRX339,CUST339,Mike Johnson,2024-02-26,-2692.15,GBP,PROD002,Data Analytics,pending,wire_transfer,APAC,Note N,,Premium
+TRX340,CUST340,,2024-03-05,2625.88,,PROD006,Cloud Storage,cancelled,paypal,Asia,Note R,50,Type A
+TRX341,CUST341,Emma Brown,25/7/2024,0,EUR,,Support Package,failed,credit card,Africa,Note T,7,Premium
+TRX342,CUST342,Jane Doe,2/1/2024,1460.17,EUR,PROD003,Data Analytics,processing,credit_card,Europe,Note O,0,Type C
+TRX343,CUST343,Mike Johnson,2024-13-9,abc123,JPY,PROD007,Support Package,completed,credit_card,Africa,Note V,85,Standard
+TRX344,CUST344,John Smith,2024-13-6,0,CAD,PROD004,Cloud Storage,failed,credit_card,Africa,Note H,95,Type B
+TRX345,CUST345,David Lee,2024-10-17,0,AUD,PROD007,Cloud Storage,failed,wire_transfer,Europe,Note J,95,Premium
+TRX346,CUST346,Robert Taylor,2024-13-4,,CAD,PROD007,Premium Support,cancelled,bank_transfer,Asia,Note G,92,Type A
+TRX347,CUST347,John Smith,8/9/2024,,GBP,PROD002,,completed,debit_card,Europe,Note X,85,Type D
+TRX348,CUST348,,2024-01-09,abc123,EUR,PROD001,Data Analytics,pending,bank_transfer,Africa,,67,Type A
+TRX349,CUST349,Robert Taylor,2024-13-14,-3952.34,CAD,PROD006,Support Package,failed,,Europe,Note Q,60,
+TRX350,CUST350,Sarah Williams,,99999999.99,,PROD007,Support Package,pending,credit card,Asia,Note T,53,Standard
+TRX351,CUST351,Mike Johnson,,4852.07,CAD,PROD005,Cloud Storage,cancelled,credit card,Africa,Note V,51,Type A
+TRX352,CUST352,John Smith,2024-02-20,0,USD,,Software License,processing,,Asia,Note A,62,Standard
+TRX353,CUST353,Mike Johnson,2024-11-26,99999999.99,GBP,PROD003,Cloud Storage,processing,wire_transfer,APAC,Note O,95,
+TRX354,CUST354,Mike Johnson,10/3/2024,abc123,,PROD004,Software License,pending,wire_transfer,Africa,Note U,,Type C
+TRX355,CUST355,Sarah Williams,2024-03-01,99999999.99,EUR,PROD002,Cloud Storage,pending,,Asia,Note O,14,Premium
+TRX356,CUST356,John Smith,,99999999.99,AUD,PROD004,,,,South America,,40,Type A
+TRX357,CUST357,John Smith,2024-13-22,99999999.99,EUR,PROD005,,processing,credit card,Asia,Note I,,Type D
+TRX358,CUST358,Emma Brown,26/4/2024,99999999.99,AUD,PROD007,Software License,COMPLETED,wire_transfer,Asia,Note O,47,Type A
+TRX359,CUST359,Mike Johnson,2024-03-26,4370.13,GBP,PROD007,Premium Support,cancelled,credit card,Europe,Note T,87,
+TRX360,CUST360,Sarah Williams,,-104.62,USD,PROD007,,failed,wire_transfer,Asia,Note Z,86,Type D
+TRX361,CUST361,David Lee,2024-04-10,-3968.68,,PROD002,API Access,pending,credit card,South America,,29,Premium
+TRX362,,David Lee,2024-13-26,-3979.84,USD,PROD002,Premium Support,COMPLETED,bank_transfer,,Note O,77,Type A
+TRX363,CUST363,Jane Doe,20/10/2024,1454.42,CAD,,Enterprise Suite,COMPLETED,credit_card,South America,Note F,,Standard
+TRX364,CUST364,,2024-01-11,abc123,GBP,PROD001,Premium Support,processing,paypal,Asia,Note V,79,Premium
+TRX365,CUST365,Mike Johnson,,1071.34,USD,PROD001,Premium Support,,credit card,APAC,Note B,41,Premium
+TRX366,CUST366,David Lee,2024-10-20,99999999.99,AUD,PROD004,Software License,failed,bank_transfer,South America,Note F,7,Premium
+TRX367,CUST367,Sarah Williams,,-2366.65,,PROD007,Cloud Storage,failed,wire_transfer,APAC,Note T,39,
+TRX368,CUST368,,,0,EUR,PROD005,,cancelled,paypal,South America,Note K,19,Type D
+TRX369,CUST369,Robert Taylor,,abc123,EUR,PROD005,Cloud Storage,cancelled,debit_card,Europe,Note U,40,Type B
+TRX370,CUST370,Mike Johnson,2024-10-08,,USD,PROD003,API Access,,debit_card,APAC,Note Z,86,Standard
+TRX371,CUST371,Robert Taylor,1/11/2024,abc123,CAD,,Software License,completed,debit_card,Africa,Note H,16,
+TRX372,CUST372,Sarah Williams,2024-03-26,99999999.99,EUR,PROD006,Enterprise Suite,COMPLETED,credit_card,APAC,Note I,48,Type D
+TRX373,CUST373,Emma Brown,,abc123,JPY,PROD007,Support Package,COMPLETED,credit_card,Asia,Note N,,Type B
+TRX374,CUST374,,2024-13-8,2845.62,,PROD004,Support Package,,paypal,Europe,Note N,2,Standard
+TRX375,CUST375,John Smith,2024-13-5,abc123,CAD,PROD005,Enterprise Suite,completed,wire_transfer,North America,Note F,99,Type A
+TRX376,CUST376,Lisa Chen,2024-08-19,99999999.99,,PROD004,Enterprise Suite,,paypal,APAC,Note O,62,Type B
+TRX377,CUST377,Jane Doe,26/9/2024,4588.85,USD,PROD001,Data Analytics,COMPLETED,bank_transfer,APAC,Note I,41,Type A
+TRX378,CUST378,Sarah Williams,2024-08-16,,USD,PROD005,Data Analytics,COMPLETED,credit card,Europe,Note B,63,Type C
+TRX379,CUST379,Jane Doe,2/10/2024,99999999.99,CAD,PROD005,,completed,,,Note D,52,Type D
+TRX380,CUST380,Mike Johnson,2024-13-25,0,CAD,PROD004,Software License,pending,bank_transfer,South America,Note T,74,Type A
+TRX381,CUST381,Emma Brown,2024-11-02,2309.1,USD,,,cancelled,,APAC,Note Z,27,
+TRX382,CUST382,John Smith,7/2/2024,3330.17,,PROD004,Premium Support,failed,paypal,,Note P,7,Standard
+TRX383,CUST383,Emma Brown,13/2/2024,2951.7,EUR,,API Access,failed,credit card,North America,Note N,44,
+TRX384,CUST384,John Smith,27/8/2024,99999999.99,CAD,PROD003,Support Package,COMPLETED,credit card,,Note S,,Standard
+TRX385,CUST385,Mike Johnson,2024-12-28,0,GBP,PROD004,API Access,pending,credit_card,APAC,Note P,78,
+TRX386,CUST386,,8/6/2024,0,GBP,PROD005,API Access,pending,credit_card,Asia,Note R,62,Type B
+TRX387,CUST387,David Lee,2024-03-26,,AUD,PROD004,Premium Support,failed,paypal,North America,Note F,9,Premium
+TRX388,CUST388,Robert Taylor,2024-02-03,3132.72,CAD,,Software License,COMPLETED,wire_transfer,Asia,Note K,,Standard
+TRX389,,Lisa Chen,2024-02-23,,CAD,,Data Analytics,,credit_card,APAC,Note C,11,
+TRX390,CUST390,Sarah Williams,24/5/2024,abc123,AUD,PROD007,Enterprise Suite,cancelled,bank_transfer,South America,Note D,28,Type B
+TRX391,CUST391,Emma Brown,2024-13-11,-1209.31,AUD,PROD004,Enterprise Suite,completed,credit_card,Europe,Note G,25,Premium
+TRX392,CUST392,Emma Brown,2024-10-12,,GBP,PROD005,Cloud Storage,completed,credit card,Asia,Note D,9,Premium
+TRX393,CUST393,Robert Taylor,2024-13-14,2269.35,USD,PROD004,Premium Support,,wire_transfer,,Note Z,94,Type C
+TRX394,CUST394,Emma Brown,2024-03-17,99999999.99,EUR,PROD002,Enterprise Suite,cancelled,,North America,Note C,41,Type A
+TRX395,CUST395,Mike Johnson,2024-13-14,99999999.99,JPY,PROD002,API Access,failed,debit_card,APAC,Note H,,Standard
+TRX396,CUST396,Jane Doe,2024-13-19,abc123,JPY,PROD005,Premium Support,completed,debit_card,APAC,Note F,96,Type C
+TRX397,CUST397,Mike Johnson,23/1/2024,99999999.99,AUD,PROD004,API Access,processing,paypal,Europe,Note P,24,
+TRX398,CUST398,Emma Brown,2024-13-28,0,GBP,PROD002,,pending,paypal,,Note S,,Type D
+TRX399,CUST399,David Lee,26/6/2024,99999999.99,,PROD004,,pending,bank_transfer,APAC,Note J,39,Premium
+TRX400,CUST400,Lisa Chen,2024-03-28,99999999.99,AUD,PROD006,Premium Support,pending,debit_card,Europe,,65,Type D
+TRX401,CUST401,Sarah Williams,,0,AUD,PROD005,Cloud Storage,pending,bank_transfer,South America,Note H,57,Type D
+TRX402,CUST402,David Lee,,99999999.99,JPY,PROD006,Software License,failed,debit_card,,Note S,83,
+TRX403,CUST403,Lisa Chen,19/2/2024,-1101.27,JPY,PROD001,Cloud Storage,COMPLETED,bank_transfer,Africa,Note H,21,Type C
+TRX404,CUST404,Emma Brown,2024-10-17,99999999.99,GBP,PROD005,Support Package,failed,credit card,Europe,Note T,82,Type C
+TRX405,CUST405,Mike Johnson,,99999999.99,AUD,,Premium Support,completed,paypal,Asia,Note U,50,Type B
+TRX406,CUST406,John Smith,2024-13-18,abc123,,PROD004,Software License,cancelled,debit_card,APAC,Note H,21,Type B
+TRX407,CUST407,John Smith,2024-13-18,99999999.99,,PROD001,Data Analytics,COMPLETED,wire_transfer,South America,Note L,65,Premium
+TRX408,CUST408,Robert Taylor,,-656.93,EUR,PROD007,API Access,,paypal,Europe,,14,
+TRX409,CUST409,David Lee,,,AUD,PROD003,Cloud Storage,cancelled,paypal,,Note A,58,Type B
+TRX410,CUST410,Robert Taylor,2024-07-14,99999999.99,AUD,PROD004,Premium Support,completed,,South America,Note R,36,Type B
+TRX411,CUST411,John Smith,,2683.39,CAD,PROD003,Premium Support,completed,wire_transfer,Europe,Note K,50,
+TRX412,CUST412,John Smith,5/1/2024,-4159.13,EUR,PROD007,Data Analytics,completed,credit_card,South America,Note G,77,Type A
+TRX413,CUST413,David Lee,2024-03-21,,JPY,PROD001,,pending,debit_card,Africa,Note E,48,Premium
+TRX414,CUST414,Lisa Chen,4/2/2024,-4954.03,JPY,PROD002,,cancelled,wire_transfer,North America,,87,
+TRX415,CUST415,Robert Taylor,,-1776.6,AUD,PROD006,API Access,processing,credit card,South America,Note P,95,Type A
+TRX143,CUST416,Robert Taylor,1/7/2024,-3669.2,AUD,PROD003,Cloud Storage,pending,paypal,South America,Note P,25,
+TRX417,CUST417,Robert Taylor,2024-07-23,1418.01,EUR,PROD004,Enterprise Suite,cancelled,paypal,Asia,Note V,56,Type C
+TRX418,CUST418,Emma Brown,,175.49,,PROD005,Enterprise Suite,pending,wire_transfer,Africa,Note R,65,Type C
+TRX419,CUST419,Lisa Chen,,3689.22,AUD,,API Access,,wire_transfer,South America,Note V,87,Type B
+TRX420,CUST420,John Smith,,0,EUR,PROD006,Software License,completed,wire_transfer,Africa,Note I,99,Standard
+TRX421,CUST421,Lisa Chen,16/9/2024,abc123,CAD,PROD003,Enterprise Suite,processing,paypal,APAC,Note M,46,
+TRX422,CUST422,Emma Brown,,-1577.26,EUR,PROD004,Support Package,processing,wire_transfer,APAC,Note N,39,Type D
+TRX423,CUST423,Jane Doe,2024-12-20,-1219.14,AUD,PROD004,Premium Support,failed,bank_transfer,North America,Note K,97,
+TRX424,CUST424,Jane Doe,2024-03-09,,AUD,PROD004,Premium Support,pending,credit_card,North America,Note O,23,
+TRX425,CUST425,Mike Johnson,23/9/2024,-3900.36,AUD,,Data Analytics,pending,bank_transfer,APAC,Note U,25,Standard
+TRX426,CUST426,,2024-05-13,0,CAD,PROD003,Data Analytics,processing,credit card,Africa,Note D,20,Standard
+TRX427,CUST427,Sarah Williams,,1080.28,CAD,PROD002,Cloud Storage,cancelled,debit_card,APAC,Note T,64,Type A
+TRX428,CUST428,John Smith,2024-12-06,0,,PROD005,Premium Support,pending,,APAC,Note O,,Premium
+TRX429,CUST429,Mike Johnson,2024-13-21,2657.13,JPY,PROD004,,completed,paypal,Africa,Note E,66,Premium
+TRX430,CUST430,,2024-13-18,4162.58,USD,PROD004,Software License,completed,credit card,North America,Note X,49,Type C
+TRX431,CUST431,Sarah Williams,,abc123,CAD,PROD001,Support Package,processing,credit_card,Africa,Note J,92,Type A
+TRX432,CUST432,Sarah Williams,14/7/2024,,JPY,PROD007,Data Analytics,cancelled,credit card,Africa,Note Q,,Standard
+TRX433,CUST433,Sarah Williams,,-1600.96,CAD,PROD006,Support Package,cancelled,credit card,South America,Note U,18,Standard
+TRX434,CUST434,Sarah Williams,,abc123,JPY,PROD004,Cloud Storage,,wire_transfer,APAC,Note J,65,Type C
+TRX435,CUST435,Mike Johnson,2024-13-7,,AUD,PROD007,Software License,processing,bank_transfer,South America,Note S,53,Standard
+TRX436,CUST436,,2024-13-12,0,GBP,PROD001,Cloud Storage,failed,wire_transfer,,Note C,2,Type C
+TRX437,CUST437,Mike Johnson,2024-04-25,abc123,JPY,PROD003,Premium Support,failed,credit_card,APAC,Note J,27,Premium
+TRX438,CUST438,Lisa Chen,2024-07-18,0,USD,PROD005,,,paypal,,Note K,18,Premium
+TRX439,CUST439,Sarah Williams,2024-11-23,abc123,USD,,,cancelled,debit_card,Europe,Note H,4,Type D
+TRX440,CUST440,Lisa Chen,2024-13-28,0,JPY,PROD007,Premium Support,pending,debit_card,Asia,Note P,16,Premium
+TRX441,CUST441,David Lee,24/7/2024,1177.91,EUR,PROD005,,failed,credit_card,Asia,Note R,,Type D
+TRX442,CUST442,Jane Doe,4/6/2024,2657.06,GBP,PROD005,Support Package,pending,debit_card,,Note U,65,Type A
+TRX443,CUST443,,2024-01-05,0,EUR,PROD007,Premium Support,failed,wire_transfer,Europe,Note O,91,Type C
+TRX444,CUST444,John Smith,,,GBP,PROD004,Cloud Storage,cancelled,,Asia,Note E,52,Standard
+TRX445,CUST445,David Lee,2024-13-10,,EUR,PROD002,,failed,credit card,South America,Note P,48,Type A
+TRX195,CUST446,Jane Doe,2024-05-01,99999999.99,USD,,Cloud Storage,processing,paypal,Africa,,15,Type B
+TRX447,CUST447,John Smith,23/12/2024,0,,,Cloud Storage,failed,paypal,Europe,,11,Type A
+TRX448,CUST448,Lisa Chen,25/7/2024,,GBP,PROD005,Software License,cancelled,,Asia,,36,Type B
+TRX449,CUST449,Sarah Williams,2024-10-21,0,USD,PROD002,API Access,cancelled,credit card,South America,Note M,22,Type A
+TRX450,CUST450,,2024-10-28,0,JPY,PROD001,Support Package,processing,credit_card,APAC,Note A,38,Type C
+TRX451,CUST451,Jane Doe,2024-13-24,-4204,AUD,,Support Package,processing,,Asia,Note T,23,
+TRX452,CUST452,Emma Brown,,2476.81,USD,PROD004,API Access,processing,,Asia,Note D,62,Type B
+TRX453,CUST453,Robert Taylor,2024-13-19,99999999.99,JPY,PROD002,Cloud Storage,,,South America,Note Y,57,Type D
+TRX454,,John Smith,2024-13-8,1280.94,USD,,,failed,credit card,APAC,,5,Type C
+TRX455,CUST455,Robert Taylor,23/4/2024,abc123,GBP,PROD001,Enterprise Suite,,credit card,,Note V,,Type A
+TRX075,CUST456,Sarah Williams,2024-13-26,99999999.99,AUD,PROD004,API Access,,paypal,Africa,Note W,,Type C
+TRX457,CUST457,Jane Doe,2024-10-04,0,AUD,PROD004,Cloud Storage,failed,wire_transfer,APAC,Note Z,70,Type C
+TRX458,CUST458,John Smith,2024-04-25,0,USD,PROD005,,failed,credit card,APAC,,66,Type A
+TRX459,CUST459,Jane Doe,2024-13-24,99999999.99,EUR,PROD002,Support Package,cancelled,credit_card,North America,Note T,15,Standard
+TRX460,,John Smith,2024-11-27,-2006.37,AUD,PROD007,Data Analytics,COMPLETED,,South America,Note A,96,Type B
+TRX461,CUST461,Emma Brown,,0,CAD,PROD001,Data Analytics,COMPLETED,credit card,Africa,Note L,52,Standard
+TRX462,CUST462,Jane Doe,4/2/2024,109.89,EUR,,Support Package,processing,credit_card,North America,Note V,36,Type A
+TRX463,CUST463,Mike Johnson,13/8/2024,99999999.99,GBP,PROD002,Enterprise Suite,COMPLETED,debit_card,APAC,Note K,85,Type A
+TRX464,CUST464,Sarah Williams,10/2/2024,2774.75,JPY,PROD002,API Access,completed,paypal,Europe,Note K,17,Type B
+TRX465,CUST465,Jane Doe,2024-13-16,0,CAD,PROD006,Premium Support,completed,wire_transfer,South America,Note Y,13,Type B
+TRX466,,,15/7/2024,0,USD,PROD006,Software License,cancelled,wire_transfer,Asia,Note Q,70,Standard
+TRX467,CUST467,Mike Johnson,21/11/2024,99999999.99,,PROD006,Support Package,completed,credit_card,Africa,Note V,47,
+TRX468,CUST468,Emma Brown,26/12/2024,abc123,EUR,PROD001,Cloud Storage,failed,wire_transfer,APAC,Note M,8,Type B
+TRX469,CUST469,Robert Taylor,,4555.67,GBP,PROD007,Data Analytics,failed,paypal,Africa,Note F,49,Type A
+TRX470,CUST470,Jane Doe,2024-13-4,3548.13,JPY,,,cancelled,bank_transfer,South America,Note Z,56,Type C
+TRX471,CUST471,Lisa Chen,8/10/2024,2737.82,CAD,,Data Analytics,processing,debit_card,Africa,Note Z,26,Type B
+TRX472,CUST472,Jane Doe,2024-10-10,-2702.03,GBP,PROD005,Cloud Storage,failed,paypal,Europe,,2,Standard
+TRX473,CUST473,Emma Brown,15/12/2024,-2141.05,EUR,PROD003,API Access,completed,debit_card,Africa,Note U,,Type A
+TRX474,CUST474,,,-2162.7,EUR,PROD005,Support Package,cancelled,debit_card,South America,Note K,7,Premium
+TRX475,CUST475,Sarah Williams,2024-13-12,99999999.99,AUD,PROD004,Software License,cancelled,bank_transfer,Asia,Note N,53,Standard
+TRX476,CUST476,David Lee,,abc123,AUD,PROD007,Cloud Storage,cancelled,credit card,APAC,Note C,59,Type A
+TRX477,CUST477,David Lee,17/9/2024,,,PROD003,API Access,pending,wire_transfer,Africa,Note I,64,Type D
+TRX478,CUST478,David Lee,2024-13-22,,JPY,PROD002,Cloud Storage,,debit_card,APAC,Note N,49,Type A
+TRX479,CUST479,John Smith,11/9/2024,abc123,CAD,PROD004,Premium Support,cancelled,bank_transfer,,Note F,29,Type B
+TRX480,CUST480,Lisa Chen,2024-11-04,0,CAD,,Data Analytics,,credit_card,Europe,Note W,91,
+TRX481,CUST481,David Lee,2024-13-3,abc123,EUR,PROD005,Premium Support,completed,paypal,Africa,Note K,19,
+TRX482,CUST482,John Smith,2024-01-18,,,PROD005,Enterprise Suite,failed,bank_transfer,APAC,Note O,36,Premium
+TRX483,CUST483,Sarah Williams,,-314.2,JPY,PROD003,API Access,completed,wire_transfer,North America,Note J,26,Type D
+TRX484,CUST484,,11/12/2024,99999999.99,GBP,,Enterprise Suite,completed,credit card,APAC,,82,Type D
+TRX485,CUST485,John Smith,2024-09-24,-1804.98,EUR,PROD007,Cloud Storage,,,Africa,Note H,13,Standard
+TRX486,CUST486,Lisa Chen,,99999999.99,GBP,PROD005,,failed,credit card,Africa,Note N,,Type A
+TRX487,CUST487,Lisa Chen,21/8/2024,99999999.99,JPY,PROD001,API Access,processing,paypal,APAC,Note Z,65,Type D
+TRX488,CUST488,David Lee,5/9/2024,4478.71,CAD,PROD006,Enterprise Suite,cancelled,credit_card,North America,Note S,37,Type B
+TRX489,CUST489,Sarah Williams,2024-12-09,,AUD,PROD006,Support Package,,bank_transfer,,Note D,49,Standard
+TRX490,CUST490,Robert Taylor,19/7/2024,-398.01,EUR,PROD003,Cloud Storage,,,Africa,Note R,,
+TRX491,CUST491,Sarah Williams,2024-07-21,0,AUD,PROD005,Software License,processing,credit card,Europe,Note J,79,Type A
+TRX492,CUST492,Emma Brown,2024-08-24,,JPY,PROD002,,failed,credit card,North America,Note P,60,Type A
+TRX493,CUST493,Lisa Chen,2024-13-4,0,AUD,PROD005,,processing,bank_transfer,,Note J,,Type B
+TRX494,CUST494,Sarah Williams,2024-13-19,3131.08,USD,,Data Analytics,completed,wire_transfer,Africa,Note C,27,Type C
+TRX495,CUST495,Sarah Williams,2024-12-20,-4267.41,GBP,PROD002,Cloud Storage,failed,wire_transfer,South America,Note W,10,Type D
+TRX496,CUST496,Robert Taylor,,,JPY,PROD007,Cloud Storage,,bank_transfer,,Note U,,Type A
+TRX497,CUST497,David Lee,28/9/2024,0,,PROD007,Support Package,,paypal,Asia,Note K,12,Type C
+TRX498,CUST498,John Smith,2024-13-6,abc123,GBP,PROD005,Support Package,COMPLETED,credit_card,North America,Note R,69,Standard
+TRX499,CUST499,Emma Brown,2024-13-27,0,JPY,PROD003,Data Analytics,COMPLETED,debit_card,Asia,Note G,,Type A
+TRX500,CUST500,John Smith,,abc123,,PROD004,Software License,,debit_card,North America,Note K,45,Standard
+TRX501,CUST501,Sarah Williams,2024-13-8,99999999.99,,PROD004,Software License,completed,bank_transfer,Asia,Note N,93,Type A
+TRX502,CUST502,Sarah Williams,28/9/2024,2408.97,EUR,PROD006,API Access,completed,debit_card,Africa,Note M,58,Type D
+TRX503,CUST503,Jane Doe,2024-12-01,abc123,USD,PROD005,,,wire_transfer,Africa,Note I,68,Type D
+TRX504,CUST504,,,abc123,EUR,PROD006,Data Analytics,completed,credit_card,,Note D,71,Type B
+TRX439,CUST505,Sarah Williams,2024-13-12,0,CAD,PROD004,Enterprise Suite,COMPLETED,wire_transfer,Europe,Note U,75,Premium
+TRX506,CUST506,Jane Doe,27/7/2024,0,GBP,PROD003,Premium Support,failed,credit card,Europe,Note J,,Type A
+TRX507,CUST507,John Smith,18/2/2024,2769.13,GBP,PROD003,Support Package,completed,debit_card,South America,Note J,36,Type C
+TRX508,CUST508,Lisa Chen,2024-13-22,0,CAD,PROD003,Premium Support,COMPLETED,credit card,APAC,Note A,21,Type D
+TRX509,CUST509,John Smith,2024-13-6,3618.82,CAD,PROD005,Premium Support,cancelled,credit_card,Africa,Note H,,Type D
+TRX510,CUST510,Robert Taylor,18/1/2024,abc123,,PROD001,Premium Support,COMPLETED,credit card,Asia,Note A,,Type D
+TRX511,CUST511,David Lee,3/9/2024,4101.1,,,,pending,wire_transfer,APAC,Note C,14,Standard
+TRX512,CUST512,Lisa Chen,11/6/2024,99999999.99,CAD,PROD002,,completed,paypal,APAC,Note P,84,
+TRX513,CUST513,Jane Doe,23/4/2024,abc123,EUR,PROD006,Data Analytics,completed,,Asia,,92,Premium
+TRX514,,Jane Doe,,99999999.99,CAD,PROD007,Data Analytics,COMPLETED,bank_transfer,Africa,Note Y,,
+TRX515,CUST515,,7/9/2024,,EUR,PROD005,API Access,COMPLETED,credit_card,Asia,Note F,,Type C
+TRX516,CUST516,Jane Doe,,99999999.99,CAD,PROD006,Data Analytics,failed,credit card,,Note W,34,Premium
+TRX517,,Jane Doe,16/9/2024,,GBP,PROD007,Support Package,cancelled,bank_transfer,Africa,Note Z,93,
+TRX518,CUST518,,2024-04-08,99999999.99,EUR,PROD005,Data Analytics,,bank_transfer,,,36,Type A
+TRX519,CUST519,Mike Johnson,7/6/2024,99999999.99,JPY,PROD003,Premium Support,,credit card,Europe,Note F,91,Premium
+TRX520,CUST520,Robert Taylor,17/1/2024,0,JPY,PROD006,,pending,,South America,Note I,25,
+TRX521,CUST521,Mike Johnson,2024-05-15,2245.42,AUD,PROD001,Premium Support,cancelled,debit_card,Africa,Note R,81,Type C
+TRX522,CUST522,Mike Johnson,,abc123,JPY,PROD006,,pending,debit_card,Europe,Note K,47,Type A
+TRX523,CUST523,Jane Doe,2024-05-08,abc123,AUD,PROD003,Cloud Storage,COMPLETED,bank_transfer,,Note K,48,Type A
+TRX524,CUST524,Mike Johnson,,99999999.99,JPY,PROD003,Data Analytics,cancelled,,North America,Note R,21,Premium
+TRX525,CUST525,Robert Taylor,2024-09-18,0,AUD,PROD006,Software License,failed,credit_card,Asia,Note Z,,Standard
+TRX526,CUST526,David Lee,2024-13-26,,,PROD002,Data Analytics,cancelled,paypal,Europe,Note Z,85,Type A
+TRX095,CUST527,Emma Brown,,99999999.99,,,,failed,credit card,North America,Note R,0,Type B
+TRX528,CUST528,Sarah Williams,2/12/2024,0,EUR,PROD007,Data Analytics,completed,bank_transfer,Africa,Note Z,,Type C
+TRX529,CUST529,,,99999999.99,AUD,PROD001,Cloud Storage,processing,credit_card,South America,Note G,,Type A
+TRX530,CUST530,Mike Johnson,17/6/2024,4061.55,USD,PROD005,Enterprise Suite,completed,credit card,APAC,Note D,55,Type C
+TRX531,CUST531,Jane Doe,2024-13-11,99999999.99,AUD,PROD005,Software License,completed,paypal,APAC,Note Z,55,Standard
+TRX532,CUST532,Robert Taylor,2024-13-21,abc123,,PROD006,API Access,processing,wire_transfer,Africa,Note X,40,Type A
+TRX533,CUST533,Robert Taylor,,4651.88,USD,PROD002,Premium Support,COMPLETED,,Europe,Note Y,65,
+TRX534,CUST534,,25/8/2024,,CAD,,,,paypal,South America,Note Y,,Premium
+TRX535,CUST535,David Lee,7/8/2024,abc123,JPY,PROD002,Support Package,processing,debit_card,,Note N,41,Type B
+TRX536,CUST536,John Smith,,433.01,AUD,PROD007,Premium Support,,debit_card,APAC,Note F,2,Premium
+TRX537,CUST537,,2024-13-19,abc123,CAD,PROD004,,completed,bank_transfer,Africa,,45,
+TRX538,CUST538,Mike Johnson,2024-13-20,,CAD,PROD006,Software License,completed,bank_transfer,Asia,Note Z,89,Premium
+TRX539,CUST539,,2024-12-05,0,,PROD007,Enterprise Suite,pending,,,Note X,36,Type D
+TRX540,CUST540,John Smith,20/2/2024,99999999.99,CAD,PROD001,,,credit_card,APAC,Note U,,
+TRX541,,John Smith,7/11/2024,abc123,EUR,PROD003,Premium Support,cancelled,paypal,North America,Note G,,Type B
+TRX542,CUST542,,2024-13-26,0,,PROD004,Cloud Storage,cancelled,wire_transfer,APAC,Note T,4,Type D
+TRX543,CUST543,John Smith,1/4/2024,1201.99,EUR,PROD004,Cloud Storage,cancelled,,South America,Note M,19,Type D
+TRX544,CUST544,Lisa Chen,,abc123,CAD,PROD004,Enterprise Suite,completed,wire_transfer,Africa,,56,Premium
+TRX545,CUST545,Lisa Chen,2024-13-19,-4599.27,,PROD002,Cloud Storage,COMPLETED,debit_card,Europe,Note O,87,Standard
+TRX546,CUST546,Lisa Chen,8/12/2024,,CAD,PROD003,Cloud Storage,completed,wire_transfer,Africa,Note F,71,Type D
+TRX547,CUST547,,2024-13-11,99999999.99,USD,PROD003,Software License,completed,credit_card,Europe,Note G,88,Type B
+TRX548,CUST548,,13/9/2024,,AUD,PROD001,Premium Support,cancelled,wire_transfer,South America,Note Q,,Type A
+TRX549,CUST549,Emma Brown,2024-13-23,,GBP,,Data Analytics,cancelled,,,Note P,,Type B
+TRX550,CUST550,Mike Johnson,2024-13-28,-3804.43,USD,PROD004,,,bank_transfer,Africa,Note K,96,Type B
+TRX551,CUST551,Emma Brown,2024-05-04,0,AUD,PROD001,Software License,COMPLETED,bank_transfer,APAC,Note D,10,Type A
+TRX552,CUST552,Emma Brown,5/6/2024,99999999.99,USD,PROD007,Premium Support,pending,,Africa,Note U,75,Premium
+TRX553,CUST553,John Smith,,,USD,PROD002,Support Package,cancelled,wire_transfer,,Note N,86,Premium
+TRX554,CUST554,Robert Taylor,25/4/2024,99999999.99,EUR,PROD006,Data Analytics,,wire_transfer,Asia,Note B,21,Type B
+TRX555,CUST555,John Smith,2024-02-08,,GBP,PROD005,Data Analytics,pending,credit_card,Africa,Note K,,Type D
+TRX556,CUST556,Emma Brown,2024-13-13,abc123,,PROD005,Software License,COMPLETED,bank_transfer,,Note S,7,
+TRX557,CUST557,Emma Brown,20/8/2024,-2423.42,JPY,PROD002,Software License,cancelled,,South America,,,Type C
+TRX558,CUST558,Emma Brown,2024-13-27,0,GBP,PROD004,Software License,pending,credit_card,APAC,Note F,73,Premium
+TRX559,CUST559,,15/4/2024,,EUR,PROD002,,processing,paypal,South America,Note B,39,Premium
+TRX560,CUST560,Sarah Williams,2024-13-9,3815.92,USD,PROD007,Premium Support,COMPLETED,credit card,Europe,Note P,91,Premium
+TRX561,CUST561,Robert Taylor,2024-08-14,4061.81,JPY,PROD001,Enterprise Suite,completed,wire_transfer,APAC,Note G,68,Type C
+TRX562,CUST562,Mike Johnson,2024-13-11,0,JPY,PROD002,Software License,COMPLETED,debit_card,APAC,,3,Type A
+TRX563,CUST563,Lisa Chen,2024-13-15,,JPY,PROD003,Support Package,pending,,Asia,Note D,36,Type B
+TRX564,CUST564,Lisa Chen,2024-13-10,,CAD,PROD006,Enterprise Suite,,credit_card,Africa,Note K,99,Type A
+TRX565,CUST565,Emma Brown,,0,USD,PROD006,Cloud Storage,cancelled,credit_card,APAC,Note V,44,Premium
+TRX566,CUST566,,3/8/2024,99999999.99,USD,,Premium Support,cancelled,paypal,Africa,Note G,,Type D
+TRX567,CUST567,Emma Brown,,abc123,USD,PROD003,Data Analytics,cancelled,credit_card,South America,,,Type C
+TRX568,CUST568,,2024-13-2,abc123,EUR,PROD005,,processing,debit_card,Europe,Note U,59,Standard
+TRX569,CUST569,Jane Doe,,4609.65,JPY,PROD002,Cloud Storage,cancelled,wire_transfer,Africa,Note L,76,Standard
+TRX570,CUST570,John Smith,,-4178.75,CAD,PROD003,,,credit_card,,Note L,37,Type A
+TRX571,CUST571,Sarah Williams,2024-06-07,4402.3,,PROD002,Data Analytics,,debit_card,Africa,Note K,11,Type B
+TRX572,CUST572,Emma Brown,2024-12-26,3200.2,EUR,PROD005,Software License,COMPLETED,paypal,Europe,Note A,17,Standard
+TRX573,CUST573,Emma Brown,,abc123,JPY,PROD004,,completed,paypal,North America,Note Y,39,Type B
+TRX574,CUST574,,20/12/2024,abc123,EUR,PROD003,Data Analytics,completed,paypal,Africa,Note V,50,Premium
+TRX575,CUST575,Jane Doe,3/7/2024,-194.01,USD,PROD003,Enterprise Suite,,paypal,Africa,Note B,71,Type D
+TRX576,CUST576,,,0,USD,PROD002,Support Package,,,Europe,Note V,94,Type D
+TRX577,CUST577,Emma Brown,2024-01-21,99999999.99,CAD,PROD006,Enterprise Suite,processing,bank_transfer,Asia,Note V,22,Type A
+TRX578,CUST578,Mike Johnson,2024-13-28,99999999.99,USD,PROD002,Enterprise Suite,pending,wire_transfer,Africa,Note I,43,Type D
+TRX492,CUST579,John Smith,2024-13-3,,GBP,PROD002,Data Analytics,processing,credit_card,APAC,Note Y,12,Type A
+TRX580,CUST580,Mike Johnson,2024-13-1,99999999.99,GBP,PROD001,,completed,paypal,Europe,Note F,52,Type A
+TRX581,CUST581,Emma Brown,26/11/2024,0,GBP,,Enterprise Suite,,wire_transfer,Africa,Note H,67,Type B
+TRX582,CUST582,Lisa Chen,,,USD,PROD007,API Access,COMPLETED,bank_transfer,Europe,Note K,58,Type D
+TRX583,CUST583,Sarah Williams,2024-08-18,-1732.12,JPY,PROD001,Data Analytics,,paypal,North America,Note M,65,Standard
+TRX584,CUST584,Jane Doe,2024-13-4,-2275.08,AUD,,,completed,wire_transfer,Africa,Note X,21,Type D
+TRX585,CUST585,Robert Taylor,2024-13-28,-922.62,JPY,PROD003,Support Package,,credit_card,Europe,Note V,32,Type C
+TRX586,CUST586,Emma Brown,6/2/2024,546.75,GBP,PROD001,API Access,COMPLETED,bank_transfer,North America,Note W,71,Type B
+TRX587,CUST587,Mike Johnson,,abc123,,PROD003,Cloud Storage,completed,,Europe,Note Z,16,Premium
+TRX588,CUST588,,2024-13-22,abc123,CAD,PROD007,Software License,cancelled,debit_card,North America,,16,Type C
+TRX589,CUST589,Emma Brown,2024-07-12,-3789.03,USD,PROD006,Enterprise Suite,failed,paypal,South America,Note P,1,Type C
+TRX590,CUST590,John Smith,2024-13-18,-2688.55,GBP,PROD003,,processing,bank_transfer,Asia,Note W,45,Type A
+TRX591,CUST591,,20/6/2024,0,EUR,PROD005,Enterprise Suite,failed,debit_card,Asia,Note U,50,Standard
+TRX592,CUST592,Robert Taylor,2024-13-19,,AUD,PROD002,Support Package,failed,credit card,Europe,Note A,14,Type B
+TRX593,CUST593,Lisa Chen,2024-05-11,-1053.03,AUD,PROD006,Software License,pending,paypal,APAC,Note B,36,
+TRX594,,,21/9/2024,99999999.99,JPY,PROD001,,pending,credit card,APAC,Note R,76,Type C
+TRX595,CUST595,John Smith,2024-13-4,0,CAD,PROD004,Premium Support,processing,,Europe,Note B,,Type A
+TRX596,CUST596,Sarah Williams,9/4/2024,,CAD,PROD005,,,,Asia,Note X,73,Premium
+TRX597,CUST597,Mike Johnson,2024-13-17,3234.25,,PROD005,API Access,failed,debit_card,APAC,,,Type A
+TRX598,CUST598,Sarah Williams,2024-13-10,4917.93,,PROD001,API Access,COMPLETED,credit_card,Asia,Note Y,66,Type D
+TRX599,CUST599,Mike Johnson,24/8/2024,-3381.11,JPY,PROD004,Cloud Storage,pending,paypal,South America,Note Z,29,Type D
+TRX600,CUST600,Robert Taylor,2024-05-18,,AUD,PROD002,Support Package,processing,debit_card,Africa,Note E,73,Type A
+TRX601,CUST601,Mike Johnson,14/4/2024,3615.15,GBP,PROD001,Data Analytics,COMPLETED,bank_transfer,North America,Note R,81,Type B
+TRX602,CUST602,David Lee,9/5/2024,abc123,USD,PROD005,Premium Support,processing,debit_card,Africa,Note L,75,Standard
+TRX603,CUST603,Lisa Chen,19/1/2024,abc123,GBP,PROD004,Premium Support,COMPLETED,wire_transfer,Africa,Note C,25,Type D
+TRX604,CUST604,Mike Johnson,2024-13-20,,EUR,PROD006,Data Analytics,COMPLETED,debit_card,APAC,Note L,64,Type A
+TRX605,CUST605,,2024-08-17,abc123,USD,PROD001,Data Analytics,cancelled,wire_transfer,Europe,Note J,35,
+TRX606,,David Lee,2024-07-19,770.26,GBP,PROD005,,pending,bank_transfer,,,85,Type A
+TRX607,CUST607,David Lee,12/7/2024,2206.43,CAD,PROD001,API Access,,credit card,South America,,3,Type A
+TRX608,CUST608,,2024-13-10,,USD,PROD002,API Access,cancelled,,APAC,Note G,43,Type D
+TRX609,CUST609,Emma Brown,2024-12-11,0,EUR,PROD004,API Access,,,,,96,
+TRX610,CUST610,Robert Taylor,26/11/2024,-3245.75,,PROD001,Premium Support,cancelled,,Europe,Note O,,Type D
+TRX611,CUST611,Robert Taylor,23/12/2024,,GBP,PROD002,,failed,paypal,APAC,Note Q,72,Type C
+TRX612,CUST612,Emma Brown,2024-13-16,abc123,EUR,,Data Analytics,processing,paypal,South America,Note K,55,Type D
+TRX613,CUST613,Robert Taylor,27/5/2024,,,PROD002,Premium Support,failed,bank_transfer,Africa,Note P,56,Type D
+TRX614,CUST614,David Lee,2024-09-28,99999999.99,CAD,PROD004,Premium Support,pending,debit_card,APAC,Note W,57,Premium
+TRX615,CUST615,David Lee,,0,JPY,PROD006,Premium Support,completed,credit card,Europe,Note S,,
+TRX616,CUST616,Lisa Chen,,abc123,CAD,PROD003,Support Package,failed,wire_transfer,South America,Note A,73,Type D
+TRX617,CUST617,Jane Doe,2024-13-28,,EUR,PROD002,Data Analytics,processing,wire_transfer,Asia,Note K,25,Premium
+TRX618,CUST618,Mike Johnson,2024-13-23,,CAD,PROD006,Cloud Storage,processing,paypal,,Note D,,Type B
+TRX619,CUST619,Lisa Chen,28/11/2024,0,AUD,PROD005,Support Package,COMPLETED,wire_transfer,,Note H,6,
+TRX620,CUST620,Jane Doe,18/9/2024,99999999.99,AUD,PROD004,Premium Support,processing,credit_card,Europe,Note D,60,Type A
+TRX621,CUST621,Lisa Chen,7/10/2024,,AUD,PROD001,Software License,pending,wire_transfer,Asia,Note F,,
+TRX622,CUST622,Sarah Williams,,2467.39,EUR,PROD007,Cloud Storage,,bank_transfer,Asia,Note Q,33,Premium
+TRX623,CUST623,John Smith,2024-12-17,,USD,,API Access,,debit_card,South America,Note X,69,Type A
+TRX624,CUST624,John Smith,,,,PROD006,Cloud Storage,COMPLETED,credit_card,Africa,Note T,47,Type B
+TRX625,CUST625,Mike Johnson,,99999999.99,CAD,PROD005,Enterprise Suite,COMPLETED,wire_transfer,Asia,Note A,,Type D
+TRX626,CUST626,Robert Taylor,2024-03-10,abc123,GBP,PROD004,Cloud Storage,,wire_transfer,South America,Note N,31,Type A
+TRX627,CUST627,David Lee,2024-13-4,-3939.79,GBP,,Support Package,failed,,Africa,Note I,62,Standard
+TRX628,CUST628,Jane Doe,,99999999.99,CAD,PROD004,Data Analytics,,credit_card,South America,Note L,5,Type A
+TRX629,CUST629,Robert Taylor,,-730.14,EUR,PROD001,Premium Support,processing,credit card,Europe,Note D,38,Standard
+TRX630,,Lisa Chen,10/11/2024,0,JPY,PROD005,Premium Support,,credit_card,APAC,,94,Standard
+TRX631,,,2024-07-14,99999999.99,CAD,PROD001,,,paypal,Europe,Note R,38,Type D
+TRX632,CUST632,Lisa Chen,,0,JPY,PROD001,Software License,failed,credit_card,North America,Note J,,Type C
+TRX633,CUST633,John Smith,2024-13-21,,GBP,,API Access,processing,debit_card,APAC,Note Z,32,Standard
+TRX634,CUST634,Lisa Chen,,,USD,PROD006,Support Package,processing,wire_transfer,Asia,,,Standard
+TRX635,CUST635,David Lee,,99999999.99,CAD,PROD002,Cloud Storage,failed,paypal,Europe,Note J,95,Premium
+TRX636,CUST636,John Smith,,99999999.99,USD,PROD002,,COMPLETED,,South America,Note T,,Type B
+TRX637,CUST637,,,-4061.29,GBP,,Support Package,,,South America,Note A,33,Type B
+TRX638,CUST638,Robert Taylor,2024-10-27,abc123,GBP,PROD003,API Access,completed,paypal,South America,,30,Standard
+TRX639,CUST639,,2024-12-12,3922.69,EUR,,Software License,failed,credit_card,North America,Note X,,
+TRX640,CUST640,Robert Taylor,2024-13-14,abc123,CAD,PROD001,,COMPLETED,paypal,APAC,,86,Type A
+TRX641,CUST641,,,0,EUR,PROD005,Data Analytics,pending,bank_transfer,APAC,Note K,43,Type B
+TRX642,CUST642,Robert Taylor,2024-08-08,,,PROD001,Software License,pending,bank_transfer,Africa,Note A,55,Standard
+TRX643,CUST643,,9/3/2024,4095.67,,PROD005,Data Analytics,pending,debit_card,Asia,Note J,82,
+TRX644,CUST644,Mike Johnson,12/11/2024,-1148.16,,PROD006,Data Analytics,COMPLETED,credit_card,North America,Note J,7,Type D
+TRX645,CUST645,Emma Brown,2024-13-11,0,EUR,PROD004,Software License,cancelled,,North America,Note Q,,Type B
+TRX646,CUST646,Jane Doe,17/12/2024,0,CAD,PROD004,,COMPLETED,paypal,Europe,Note X,47,Type B
+TRX647,CUST647,Mike Johnson,2024-13-16,99999999.99,CAD,PROD006,API Access,COMPLETED,credit_card,Asia,Note A,56,Type B
+TRX648,CUST648,Mike Johnson,,-3658.15,,PROD002,Cloud Storage,pending,paypal,Europe,Note Z,,Standard
+TRX649,CUST649,Emma Brown,2024-12-09,99999999.99,GBP,PROD005,Data Analytics,,credit_card,Africa,Note M,96,Premium
+TRX650,CUST650,Robert Taylor,2024-13-23,abc123,AUD,PROD007,API Access,COMPLETED,paypal,North America,Note F,29,Premium
+TRX651,CUST651,David Lee,,-2102.25,AUD,PROD001,Support Package,COMPLETED,credit_card,Africa,Note W,89,Type B
+TRX652,CUST652,Lisa Chen,13/1/2024,2912.3,GBP,PROD005,Support Package,pending,paypal,Europe,Note S,54,
+TRX653,CUST653,Sarah Williams,,1661.82,GBP,PROD007,Enterprise Suite,,credit card,Africa,Note H,29,Standard
+TRX654,CUST654,,23/9/2024,,GBP,PROD002,API Access,completed,bank_transfer,Africa,Note M,25,
+TRX655,CUST655,Robert Taylor,,-3635.02,EUR,PROD006,Support Package,COMPLETED,paypal,APAC,Note K,,Type C
+TRX656,CUST656,Emma Brown,24/3/2024,,USD,PROD005,Premium Support,COMPLETED,bank_transfer,Asia,Note I,61,Type C
+TRX657,CUST657,David Lee,2024-13-2,-3304.05,GBP,PROD007,Premium Support,cancelled,credit_card,Africa,,19,Standard
+TRX658,CUST658,,,-4880.78,AUD,PROD001,API Access,processing,wire_transfer,North America,,98,
+TRX510,CUST659,Emma Brown,2024-09-17,4687.62,,PROD003,Cloud Storage,processing,,Africa,Note O,22,Standard
+TRX660,CUST660,Mike Johnson,,99999999.99,AUD,PROD001,Data Analytics,cancelled,,Asia,Note R,,
+TRX661,CUST661,David Lee,2024-06-03,99999999.99,USD,PROD002,,failed,wire_transfer,,Note P,81,Type A
+TRX662,CUST662,David Lee,11/1/2024,,GBP,PROD006,API Access,completed,,Europe,Note D,1,Type C
+TRX663,CUST663,Robert Taylor,28/12/2024,99999999.99,,,Premium Support,cancelled,paypal,APAC,Note E,52,Type C
+TRX664,CUST664,David Lee,2024-13-16,99999999.99,GBP,PROD003,Data Analytics,processing,,Asia,Note L,67,Type D
+TRX665,CUST665,Lisa Chen,18/9/2024,0,,PROD004,Support Package,processing,debit_card,Asia,Note Z,,Type B
+TRX666,CUST666,Jane Doe,2024-13-1,99999999.99,,,Cloud Storage,COMPLETED,paypal,Europe,Note Q,,
+TRX667,CUST667,Sarah Williams,2024-06-10,0,JPY,,,COMPLETED,debit_card,Europe,Note E,80,Premium
+TRX668,CUST668,Jane Doe,2024-13-8,,USD,PROD005,Support Package,completed,,Africa,Note N,86,Standard
+TRX669,CUST669,John Smith,,abc123,GBP,PROD003,Data Analytics,pending,wire_transfer,APAC,Note Q,77,Standard
+TRX670,CUST670,John Smith,2024-13-19,99999999.99,GBP,PROD006,Support Package,completed,paypal,Europe,Note W,75,Type D
+TRX671,CUST671,Jane Doe,2024-13-9,99999999.99,USD,PROD003,Enterprise Suite,processing,,Asia,Note Z,47,Type A
+TRX672,CUST672,Sarah Williams,2024-01-23,abc123,GBP,PROD006,Premium Support,processing,bank_transfer,South America,Note I,86,Type C
+TRX673,CUST673,Sarah Williams,7/7/2024,abc123,EUR,PROD001,Software License,failed,credit_card,North America,Note R,90,Type A
+TRX674,CUST674,Robert Taylor,24/10/2024,abc123,GBP,PROD001,Cloud Storage,COMPLETED,wire_transfer,Africa,Note J,45,Type D
+TRX675,CUST675,Robert Taylor,2024-02-08,0,,,API Access,completed,credit_card,APAC,Note U,68,Standard
+TRX676,CUST676,Mike Johnson,,,JPY,,API Access,failed,wire_transfer,North America,Note J,57,Standard
+TRX677,CUST677,,2024-04-08,4304.23,GBP,PROD001,Enterprise Suite,pending,,South America,Note A,26,Type D
+TRX678,CUST678,Lisa Chen,2024-13-17,548.41,JPY,PROD004,Software License,,,Europe,Note X,91,
+TRX679,CUST679,Lisa Chen,,abc123,JPY,PROD002,,failed,paypal,South America,Note R,67,Type A
+TRX680,CUST680,Mike Johnson,9/5/2024,99999999.99,CAD,PROD001,Support Package,completed,credit_card,Europe,Note Y,30,Type A
+TRX681,CUST681,David Lee,2024-13-15,3095.44,,PROD006,API Access,,wire_transfer,APAC,Note T,90,Type A
+TRX682,CUST682,,23/1/2024,-3224.25,GBP,PROD007,API Access,pending,credit_card,Europe,Note F,49,Premium
+TRX683,CUST683,,,abc123,,PROD004,Premium Support,,credit card,APAC,Note E,91,Type D
+TRX684,CUST684,Mike Johnson,2024-13-11,,AUD,PROD007,Software License,cancelled,credit card,North America,Note D,12,Type A
+TRX685,CUST685,Sarah Williams,21/5/2024,,,PROD007,Software License,COMPLETED,wire_transfer,Africa,Note L,34,Standard
+TRX686,CUST686,Robert Taylor,2024-05-04,-2532.11,AUD,PROD003,Enterprise Suite,completed,wire_transfer,Europe,Note D,36,Type C
+TRX687,CUST687,Sarah Williams,2024-13-27,0,EUR,PROD003,API Access,,credit card,,Note Q,89,Standard
+TRX688,CUST688,Sarah Williams,,-2181.8,AUD,PROD003,,,credit card,South America,Note K,,Type C
+TRX689,CUST689,Sarah Williams,2024-13-14,,AUD,,Support Package,pending,credit_card,Europe,Note M,29,Type C
+TRX690,CUST690,Sarah Williams,2024-13-2,99999999.99,GBP,PROD007,,,bank_transfer,,,90,Type B
+TRX691,CUST691,Robert Taylor,2024-13-19,,EUR,PROD001,Support Package,processing,bank_transfer,APAC,Note G,26,
+TRX692,CUST692,David Lee,2024-02-20,0,USD,PROD003,,COMPLETED,credit_card,North America,Note C,3,Premium
+TRX693,CUST693,John Smith,2024-13-19,0,EUR,PROD007,Support Package,cancelled,credit card,,Note G,20,Type D
+TRX694,CUST694,David Lee,2024-13-13,-2750.5,,PROD007,Premium Support,processing,wire_transfer,Asia,Note G,,Type C
+TRX695,CUST695,Jane Doe,2024-11-19,3469.12,USD,PROD002,API Access,COMPLETED,,South America,Note R,4,
+TRX696,CUST696,Lisa Chen,27/12/2024,716.39,EUR,PROD005,Data Analytics,completed,paypal,South America,Note N,61,Premium
+TRX697,CUST697,Emma Brown,,,,PROD001,Software License,completed,,Africa,Note Z,97,Type B
+TRX698,CUST698,Lisa Chen,24/1/2024,99999999.99,EUR,PROD004,,cancelled,wire_transfer,Africa,Note R,23,Type A
+TRX699,CUST699,Sarah Williams,,-113.69,CAD,PROD005,Software License,,wire_transfer,Africa,Note V,76,Type B
+TRX700,CUST700,Sarah Williams,20/9/2024,,AUD,PROD003,API Access,,credit_card,Africa,Note O,43,
+TRX701,CUST701,Mike Johnson,2024-13-10,-2830.79,USD,PROD001,Software License,cancelled,bank_transfer,Europe,Note L,34,
+TRX702,CUST702,Jane Doe,2024-13-27,,,PROD003,Software License,COMPLETED,paypal,North America,Note Z,25,Type B
+TRX703,CUST703,Lisa Chen,28/6/2024,abc123,CAD,PROD001,Support Package,processing,bank_transfer,,Note K,11,Type B
+TRX704,CUST704,Emma Brown,20/7/2024,abc123,,PROD007,Premium Support,,credit_card,North America,Note Z,11,Type D
+TRX705,CUST705,Lisa Chen,2024-07-19,-4102.74,CAD,PROD005,Data Analytics,COMPLETED,debit_card,North America,Note G,3,Type A
+TRX706,CUST706,Emma Brown,,abc123,JPY,,Enterprise Suite,processing,paypal,Africa,Note L,86,Type B
+TRX707,CUST707,Lisa Chen,7/4/2024,,JPY,PROD003,Support Package,completed,paypal,Africa,Note I,44,Type A
+TRX708,CUST708,Mike Johnson,2024-13-11,3533,AUD,PROD002,API Access,processing,,Asia,Note B,78,
+TRX709,CUST709,,2024-07-17,0,CAD,PROD002,Support Package,failed,wire_transfer,Asia,Note O,53,
+TRX710,CUST710,David Lee,2024-12-01,-1328.85,GBP,PROD005,,cancelled,wire_transfer,South America,Note W,27,Type C
+TRX711,CUST711,Jane Doe,,99999999.99,USD,PROD007,Premium Support,COMPLETED,bank_transfer,South America,Note H,80,Type D
+TRX712,CUST712,Mike Johnson,27/5/2024,,USD,PROD005,API Access,COMPLETED,credit card,Asia,Note B,,Type A
+TRX713,,John Smith,2024-13-16,99999999.99,AUD,PROD006,Premium Support,cancelled,credit card,APAC,Note F,34,Type C
+TRX714,CUST714,Mike Johnson,2024-07-05,,AUD,PROD003,Enterprise Suite,processing,credit card,Asia,Note K,,Type D
+TRX715,CUST715,Jane Doe,,abc123,CAD,PROD002,Data Analytics,COMPLETED,debit_card,South America,Note Q,99,Type A
+TRX716,CUST716,Emma Brown,,-4458.27,GBP,PROD002,Support Package,completed,,Europe,Note W,2,Type B
+TRX717,CUST717,Sarah Williams,11/9/2024,3437.22,,PROD006,API Access,completed,bank_transfer,South America,Note O,,
+TRX718,CUST718,Lisa Chen,,abc123,USD,PROD002,Software License,failed,bank_transfer,South America,Note X,,Type B
+TRX719,CUST719,Lisa Chen,1/4/2024,99999999.99,JPY,PROD005,Premium Support,cancelled,credit_card,APAC,Note U,,Standard
+TRX720,CUST720,John Smith,2024-07-21,0,CAD,PROD006,Enterprise Suite,failed,bank_transfer,Europe,Note B,50,Type B
+TRX721,CUST721,Emma Brown,,,USD,,Software License,completed,credit_card,North America,,94,Premium
+TRX722,CUST722,Mike Johnson,16/5/2024,,GBP,PROD004,Enterprise Suite,failed,,,Note R,21,Type C
+TRX723,CUST723,David Lee,2024-13-9,0,,PROD001,Data Analytics,processing,wire_transfer,Asia,Note K,5,Type B
+TRX724,CUST724,John Smith,2024-06-02,-4349.03,USD,PROD005,Data Analytics,processing,credit_card,Europe,Note R,98,
+TRX725,CUST725,Lisa Chen,2024-09-28,0,EUR,PROD005,Data Analytics,failed,wire_transfer,,Note M,,Type C
+TRX726,CUST726,David Lee,2024-04-04,0,CAD,PROD004,API Access,pending,,North America,Note N,52,Type B
+TRX727,CUST727,Jane Doe,2024-13-19,1507.38,EUR,PROD006,Data Analytics,,bank_transfer,South America,Note L,92,Premium
+TRX728,CUST728,Lisa Chen,5/7/2024,489.52,EUR,PROD003,Enterprise Suite,COMPLETED,paypal,,Note J,58,Type C
+TRX729,CUST729,Robert Taylor,19/2/2024,99999999.99,AUD,PROD002,,COMPLETED,wire_transfer,South America,Note K,43,Standard
+TRX730,CUST730,David Lee,14/4/2024,-841.23,CAD,PROD002,Data Analytics,failed,bank_transfer,South America,Note A,10,Type B
+TRX731,CUST731,Lisa Chen,2024-01-07,0,GBP,PROD007,Support Package,COMPLETED,credit card,,Note U,55,Premium
+TRX732,CUST732,Sarah Williams,,abc123,JPY,PROD002,Data Analytics,cancelled,,North America,Note F,,
+TRX733,,John Smith,2024-13-5,0,,,Support Package,cancelled,credit card,,,28,Standard
+TRX734,,,2024-04-04,99999999.99,GBP,,Data Analytics,processing,debit_card,APAC,Note D,90,Type C
+TRX735,CUST735,Lisa Chen,2024-13-5,4736.29,CAD,PROD003,Premium Support,pending,debit_card,,Note V,,Type A
+TRX736,CUST736,Emma Brown,2024-13-28,,EUR,PROD002,Data Analytics,completed,paypal,Asia,Note N,,Type B
+TRX737,CUST737,Robert Taylor,25/12/2024,0,GBP,PROD003,Enterprise Suite,pending,wire_transfer,North America,Note X,20,Premium
+TRX738,CUST738,Robert Taylor,2024-13-10,-3782.62,EUR,,Premium Support,processing,debit_card,North America,Note C,22,
+TRX739,CUST739,John Smith,2024-12-06,abc123,,PROD007,,COMPLETED,credit card,APAC,Note L,56,Premium
+TRX572,CUST740,John Smith,24/4/2024,-2766.62,JPY,,Support Package,pending,paypal,Africa,Note D,51,Premium
+TRX741,CUST741,Mike Johnson,2024-01-02,4461.25,USD,PROD003,Support Package,,paypal,North America,Note A,15,Type B
+TRX742,CUST742,Emma Brown,2024-09-23,0,AUD,PROD004,Support Package,completed,,Africa,Note M,33,Premium
+TRX743,CUST743,Robert Taylor,2024-08-12,-4419.1,,PROD001,Enterprise Suite,,credit_card,Europe,Note R,42,Type C
+TRX744,CUST744,Sarah Williams,1/5/2024,1390.11,USD,PROD002,,pending,bank_transfer,South America,Note N,58,Premium
+TRX745,CUST745,,2024-11-05,-4960.34,USD,,Support Package,pending,credit card,APAC,Note Y,,Standard
+TRX746,CUST746,,2024-13-24,0,AUD,PROD005,API Access,processing,paypal,Asia,Note I,,Standard
+TRX747,CUST747,Lisa Chen,2024-13-27,-4062.83,CAD,PROD006,Data Analytics,COMPLETED,credit card,Asia,Note C,42,Type B
+TRX748,CUST748,Robert Taylor,2024-13-11,-4612.74,CAD,PROD001,Software License,cancelled,credit_card,APAC,Note Z,2,Type C
+TRX749,CUST749,Mike Johnson,3/8/2024,abc123,CAD,PROD004,Software License,failed,,APAC,Note N,50,Type B
+TRX750,CUST750,,2024-03-21,4497.41,,PROD006,Data Analytics,COMPLETED,debit_card,South America,Note I,54,Type B
+TRX751,CUST751,Lisa Chen,2024-03-24,,AUD,PROD004,,pending,wire_transfer,South America,Note S,,Standard
+TRX198,CUST752,Mike Johnson,,abc123,USD,PROD001,Software License,pending,paypal,North America,Note G,68,Premium
+TRX753,CUST753,Jane Doe,,2244.43,USD,PROD002,Support Package,cancelled,bank_transfer,Africa,Note P,35,Premium
+TRX754,CUST754,David Lee,2024-13-22,0,EUR,PROD006,Support Package,pending,,Europe,Note J,10,Type D
+TRX755,CUST755,David Lee,2024-13-3,abc123,GBP,PROD003,Support Package,COMPLETED,wire_transfer,South America,Note A,60,Type D
+TRX756,,Emma Brown,2024-13-11,0,USD,PROD002,Software License,cancelled,bank_transfer,Africa,Note M,99,Type C
+TRX757,CUST757,John Smith,13/3/2024,99999999.99,,PROD002,Data Analytics,completed,paypal,,Note F,53,Standard
+TRX758,,,2024-01-23,,JPY,PROD003,API Access,pending,paypal,South America,Note O,,Type A
+TRX759,CUST759,Jane Doe,2024-13-15,-1232.34,CAD,,,processing,credit_card,Asia,Note M,3,
+TRX760,CUST760,Jane Doe,2024-13-11,0,GBP,PROD006,Support Package,failed,,Europe,Note Z,1,
+TRX761,CUST761,Mike Johnson,,99999999.99,,PROD007,,completed,credit_card,South America,Note Z,59,Type D
+TRX762,CUST762,Lisa Chen,2024-05-20,,USD,PROD007,Data Analytics,failed,debit_card,Africa,Note E,11,Type B
+TRX763,CUST763,John Smith,,0,CAD,PROD005,Cloud Storage,failed,paypal,APAC,Note Q,78,Type C
+TRX272,CUST764,Jane Doe,15/2/2024,,JPY,PROD007,,COMPLETED,debit_card,Asia,Note F,16,Premium
+TRX765,CUST765,Lisa Chen,2024-02-17,99999999.99,USD,PROD006,API Access,,credit card,South America,Note G,43,Type A
+TRX766,CUST766,Jane Doe,2024-13-6,-1490.18,GBP,PROD001,API Access,pending,credit_card,Asia,Note O,65,
+TRX767,CUST767,John Smith,28/6/2024,99999999.99,,PROD005,Support Package,pending,credit_card,APAC,Note B,,Type C
+TRX768,CUST768,Lisa Chen,,abc123,JPY,PROD001,Premium Support,completed,credit_card,,Note B,82,Type B
+TRX769,CUST769,Emma Brown,2024-12-16,99999999.99,,PROD005,,pending,credit_card,North America,Note B,71,Type B
+TRX770,CUST770,Jane Doe,2024-13-9,,,PROD004,Enterprise Suite,pending,wire_transfer,,Note P,77,Type C
+TRX771,CUST771,Mike Johnson,2024-06-12,abc123,USD,PROD003,Software License,failed,credit_card,North America,Note A,36,Type C
+TRX772,CUST772,Robert Taylor,12/7/2024,107.41,GBP,PROD003,Enterprise Suite,failed,credit_card,South America,Note D,,Standard
+TRX773,CUST773,Robert Taylor,2024-06-02,0,JPY,,Cloud Storage,COMPLETED,paypal,South America,Note Q,84,Premium
+TRX774,CUST774,David Lee,19/5/2024,99999999.99,,PROD001,,processing,bank_transfer,Europe,Note E,73,Type A
+TRX775,CUST775,Robert Taylor,13/12/2024,0,JPY,PROD007,API Access,completed,credit card,APAC,Note E,29,Standard
+TRX694,CUST776,Robert Taylor,,-901.78,,,Data Analytics,COMPLETED,credit card,North America,Note Y,1,Type D
+TRX189,CUST777,Robert Taylor,,4648.27,EUR,PROD002,,processing,credit card,Europe,Note F,5,Type B
+TRX778,CUST778,Robert Taylor,,-4072.83,AUD,PROD006,Premium Support,completed,credit_card,South America,Note P,7,Type B
+TRX779,CUST779,John Smith,2024-05-07,0,CAD,PROD002,Enterprise Suite,failed,debit_card,North America,Note J,9,Type D
+TRX780,CUST780,Robert Taylor,2024-13-4,713.87,USD,PROD004,API Access,cancelled,credit_card,South America,Note A,96,Premium
+TRX781,CUST781,Jane Doe,,0,CAD,PROD001,API Access,,credit_card,Africa,Note G,32,Type A
+TRX782,,Emma Brown,,99999999.99,JPY,PROD007,Data Analytics,pending,bank_transfer,South America,Note O,53,Type A
+TRX783,CUST783,Jane Doe,2024-13-24,0,JPY,PROD006,Cloud Storage,failed,,Asia,Note U,18,Standard
+TRX784,CUST784,Mike Johnson,2024-11-27,3972.93,AUD,PROD001,Premium Support,cancelled,debit_card,Europe,Note Y,66,Standard
+TRX785,CUST785,Robert Taylor,2024-07-02,0,AUD,,Premium Support,processing,credit card,South America,Note R,83,Type D
+TRX786,CUST786,Jane Doe,2024-01-23,abc123,GBP,PROD007,Data Analytics,pending,bank_transfer,Europe,Note M,24,Type A
+TRX787,CUST787,Jane Doe,2024-13-9,-232.95,AUD,PROD001,Data Analytics,failed,debit_card,,Note S,18,Type D
+TRX788,CUST788,Sarah Williams,2024-09-26,-1604.33,,PROD005,Enterprise Suite,failed,paypal,Asia,Note Q,44,Type C
+TRX789,CUST789,Robert Taylor,,99999999.99,CAD,PROD003,,COMPLETED,credit_card,South America,Note B,39,Type B
+TRX790,CUST790,Sarah Williams,,388.37,GBP,,Enterprise Suite,failed,debit_card,Africa,Note H,28,Standard
+TRX791,CUST791,Mike Johnson,2024-13-1,-478.31,JPY,PROD005,Premium Support,pending,bank_transfer,North America,Note R,46,
+TRX792,,Jane Doe,5/4/2024,,CAD,PROD006,Data Analytics,processing,,APAC,Note N,79,Premium
+TRX793,CUST793,Lisa Chen,,99999999.99,EUR,PROD003,API Access,completed,paypal,South America,Note X,44,Type D
+TRX794,CUST794,Sarah Williams,2024-01-10,1154.22,EUR,PROD004,API Access,processing,debit_card,Europe,Note S,32,Type C
+TRX795,CUST795,Robert Taylor,,-3084.34,USD,,,cancelled,debit_card,South America,Note Q,,Standard
+TRX796,CUST796,Emma Brown,2024-13-25,99999999.99,AUD,PROD001,API Access,completed,paypal,North America,Note Y,36,
+TRX797,CUST797,David Lee,,abc123,GBP,PROD003,API Access,pending,bank_transfer,APAC,Note S,72,Standard
+TRX798,CUST798,Jane Doe,2024-13-25,99999999.99,JPY,PROD001,Enterprise Suite,processing,wire_transfer,Asia,Note O,,Type B
+TRX799,CUST799,John Smith,2024-13-13,99999999.99,CAD,PROD001,Data Analytics,,debit_card,Africa,,7,Standard
+TRX800,CUST800,Lisa Chen,2024-13-11,0,AUD,PROD006,API Access,,credit_card,South America,,35,Type C
+TRX801,CUST801,John Smith,,abc123,JPY,PROD007,Support Package,COMPLETED,paypal,North America,Note X,24,Premium
+TRX802,CUST802,David Lee,,99999999.99,EUR,PROD003,Enterprise Suite,,credit card,North America,Note H,72,Type A
+TRX803,CUST803,,2024-13-20,0,AUD,PROD006,API Access,pending,credit card,,Note F,93,Type D
+TRX804,CUST804,,6/10/2024,1236.98,USD,PROD003,,pending,bank_transfer,Europe,Note N,65,Premium
+TRX805,CUST805,Sarah Williams,,0,EUR,PROD002,API Access,processing,bank_transfer,,Note S,24,Type B
+TRX806,CUST806,David Lee,,0,JPY,PROD005,Premium Support,,wire_transfer,Asia,Note I,75,Type A
+TRX807,CUST807,Robert Taylor,,,EUR,PROD001,API Access,failed,credit_card,,Note J,95,Standard
+TRX808,,,2024-13-14,99999999.99,USD,PROD001,Premium Support,completed,wire_transfer,APAC,,56,Type D
+TRX809,CUST809,Mike Johnson,2024-08-15,4418.98,JPY,PROD002,Support Package,,wire_transfer,APAC,Note R,98,Type A
+TRX810,CUST810,John Smith,8/10/2024,abc123,EUR,PROD001,Software License,pending,,Europe,Note L,56,Standard
+TRX811,CUST811,,2024-13-27,0,,PROD003,Software License,pending,,Africa,Note U,28,Premium
+TRX812,CUST812,Mike Johnson,,abc123,CAD,PROD002,Enterprise Suite,failed,debit_card,Asia,Note R,56,Standard
+TRX813,CUST813,,2/10/2024,4790.86,GBP,PROD003,Cloud Storage,completed,credit_card,Africa,Note D,6,Premium
+TRX814,CUST814,,18/2/2024,-2858.43,USD,PROD004,Software License,completed,bank_transfer,Asia,Note S,54,Type D
+TRX815,CUST815,John Smith,2024-13-19,-3321.79,EUR,PROD003,Support Package,cancelled,credit card,APAC,Note X,55,Type D
+TRX816,CUST816,Mike Johnson,10/6/2024,abc123,AUD,PROD003,,failed,credit card,Europe,Note N,34,Type C
+TRX817,CUST817,Robert Taylor,17/10/2024,1142.38,,PROD002,API Access,cancelled,debit_card,,Note H,,Premium
+TRX818,CUST818,Sarah Williams,5/7/2024,99999999.99,GBP,,Enterprise Suite,failed,wire_transfer,North America,Note H,19,Type B
+TRX819,,Mike Johnson,12/2/2024,,GBP,PROD001,API Access,,bank_transfer,APAC,Note B,46,
+TRX820,CUST820,Robert Taylor,2024-13-4,99999999.99,CAD,PROD005,API Access,failed,bank_transfer,South America,Note N,44,Type B
+TRX821,CUST821,John Smith,2024-13-23,-411.17,EUR,,Support Package,COMPLETED,credit_card,Asia,Note E,8,Type B
+TRX822,CUST822,Lisa Chen,2024-06-23,,CAD,,,,credit_card,Africa,Note I,,Type A
+TRX823,CUST823,Mike Johnson,2024-02-21,0,JPY,PROD003,,cancelled,debit_card,Europe,Note H,53,Type B
+TRX824,CUST824,John Smith,1/4/2024,abc123,GBP,PROD005,Enterprise Suite,failed,paypal,Europe,Note E,93,Standard
+TRX825,CUST825,Emma Brown,2024-12-10,459.84,EUR,PROD003,Cloud Storage,pending,debit_card,North America,Note D,85,Standard
+TRX826,CUST826,Robert Taylor,,1739.63,,PROD002,Enterprise Suite,completed,credit card,Africa,Note Q,22,Type C
+TRX827,CUST827,Jane Doe,24/12/2024,99999999.99,JPY,PROD005,Cloud Storage,processing,paypal,Europe,Note B,55,Standard
+TRX828,CUST828,John Smith,2024-13-23,abc123,GBP,PROD004,Software License,failed,credit card,APAC,Note E,40,Type C
+TRX829,CUST829,Lisa Chen,2024-13-6,-2660.33,EUR,,Software License,COMPLETED,credit_card,Europe,Note A,74,Type D
+TRX830,CUST830,David Lee,2024-13-3,-2714.32,GBP,PROD001,Software License,pending,credit_card,APAC,Note O,15,Premium
+TRX831,CUST831,Jane Doe,2024-08-24,,EUR,PROD002,API Access,processing,wire_transfer,Europe,Note U,,Type B
+TRX832,CUST832,,2024-05-18,abc123,GBP,,,,credit_card,South America,Note R,,
+TRX833,CUST833,,,99999999.99,,PROD002,Enterprise Suite,pending,,,Note B,48,Standard
+TRX834,CUST834,John Smith,,4560.54,JPY,PROD003,Cloud Storage,,bank_transfer,,Note Q,48,Type D
+TRX835,CUST835,Mike Johnson,2024-13-4,-1498.78,EUR,PROD007,API Access,processing,credit_card,Asia,Note J,21,Type A
+TRX836,CUST836,John Smith,2024-01-24,,JPY,PROD002,Software License,cancelled,bank_transfer,North America,Note P,80,Type B
+TRX837,CUST837,David Lee,2024-02-15,0,GBP,PROD005,Cloud Storage,cancelled,,APAC,Note I,70,Type D
+TRX544,CUST838,John Smith,,1170.07,,PROD003,Data Analytics,processing,,Asia,Note A,65,Type D
+TRX839,CUST839,David Lee,,0,USD,,Cloud Storage,completed,credit_card,Europe,Note O,71,
+TRX840,CUST840,Sarah Williams,15/8/2024,2644.8,,PROD007,Support Package,pending,wire_transfer,Africa,Note K,45,Type C
+TRX841,CUST841,,2024-03-21,0,CAD,PROD001,Support Package,processing,,,Note J,66,Type B
+TRX842,CUST842,Mike Johnson,2024-03-08,99999999.99,AUD,PROD004,Support Package,processing,paypal,Africa,Note J,47,Type A
+TRX843,CUST843,Emma Brown,2024-13-15,99999999.99,JPY,,Software License,failed,credit_card,Asia,Note Y,21,Type B
+TRX844,CUST844,John Smith,4/5/2024,-2009.5,USD,,Cloud Storage,processing,debit_card,,Note J,63,Type B
+TRX845,CUST845,Robert Taylor,22/12/2024,0,EUR,PROD007,Enterprise Suite,pending,wire_transfer,North America,,,Premium
+TRX846,CUST846,David Lee,,99999999.99,EUR,,Cloud Storage,pending,debit_card,Asia,,0,Type A
+TRX847,CUST847,Robert Taylor,2024-11-26,-1591.48,GBP,PROD001,API Access,failed,paypal,Asia,Note T,71,Standard
+TRX848,CUST848,,8/6/2024,,CAD,PROD002,Software License,completed,wire_transfer,North America,Note P,36,Type B
+TRX849,CUST849,Jane Doe,2024-13-28,0,EUR,PROD004,Cloud Storage,COMPLETED,wire_transfer,North America,Note B,90,Type C
+TRX850,CUST850,Jane Doe,2024-11-21,abc123,,PROD002,API Access,cancelled,wire_transfer,North America,Note U,43,
+TRX851,CUST851,John Smith,2024-13-6,,GBP,PROD005,Enterprise Suite,pending,debit_card,South America,Note V,35,Type D
+TRX038,CUST852,John Smith,,4999.73,,PROD001,Data Analytics,COMPLETED,bank_transfer,Europe,,9,Standard
+TRX853,CUST853,David Lee,2024-04-03,99999999.99,JPY,PROD007,Data Analytics,pending,,APAC,Note K,,Standard
+TRX854,CUST854,Robert Taylor,26/7/2024,,AUD,PROD003,Software License,pending,paypal,APAC,Note S,,Type B
+TRX855,CUST855,Robert Taylor,2024-13-7,-1782.65,USD,PROD004,Enterprise Suite,completed,wire_transfer,Africa,Note V,,Type A
+TRX856,CUST856,Robert Taylor,,,EUR,PROD007,Premium Support,failed,wire_transfer,APAC,Note J,14,Type B
+TRX857,CUST857,John Smith,,,,PROD002,Data Analytics,completed,credit card,Europe,Note D,,Type B
+TRX858,CUST858,Robert Taylor,2024-05-11,936.91,AUD,PROD005,API Access,processing,credit_card,Europe,Note I,,Type C
+TRX859,CUST859,David Lee,,99999999.99,,PROD004,Data Analytics,,credit card,South America,Note D,,Standard
+TRX860,CUST860,John Smith,2024-13-24,,AUD,PROD005,Cloud Storage,failed,,North America,Note S,0,Type C
+TRX861,CUST861,Sarah Williams,,99999999.99,CAD,PROD001,,failed,debit_card,Africa,Note K,79,Type A
+TRX862,CUST862,Jane Doe,,0,USD,,Software License,COMPLETED,debit_card,South America,Note U,25,Standard
+TRX863,CUST863,,2024-03-18,-3630.49,CAD,PROD001,API Access,pending,paypal,South America,Note L,88,Type D
+TRX864,CUST864,Mike Johnson,,99999999.99,GBP,PROD005,,failed,bank_transfer,,Note D,97,Type B
+TRX865,CUST865,Emma Brown,2024-13-5,0,GBP,,Support Package,,debit_card,Europe,Note M,0,Type C
+TRX866,CUST866,Lisa Chen,3/6/2024,660.17,AUD,PROD006,Data Analytics,failed,credit_card,Europe,Note I,,Type C
+TRX867,CUST867,Jane Doe,2024-10-14,99999999.99,CAD,,Software License,,paypal,Europe,Note Y,18,
+TRX868,,Lisa Chen,2024-06-28,,,PROD002,,completed,,Africa,Note O,42,Standard
+TRX869,CUST869,Mike Johnson,,,AUD,PROD006,Enterprise Suite,cancelled,wire_transfer,APAC,Note M,16,Type B
+TRX870,CUST870,David Lee,2024-13-24,,EUR,PROD005,Enterprise Suite,completed,wire_transfer,Europe,Note H,46,Type D
+TRX871,CUST871,Jane Doe,2024-05-11,0,AUD,PROD005,Enterprise Suite,processing,wire_transfer,North America,Note D,91,Type D
+TRX872,CUST872,Sarah Williams,2024-03-21,99999999.99,CAD,PROD007,Premium Support,failed,debit_card,Africa,,80,Type A
+TRX873,CUST873,David Lee,,1820.03,EUR,PROD007,Software License,failed,credit_card,North America,Note A,68,Standard
+TRX874,CUST874,John Smith,10/12/2024,-4885.67,JPY,PROD006,Enterprise Suite,cancelled,credit_card,Europe,Note U,16,Type C
+TRX875,CUST875,Emma Brown,2024-13-12,99999999.99,USD,PROD005,Software License,completed,credit card,North America,Note U,69,Type B
+TRX876,CUST876,Jane Doe,2024-09-26,1500.65,EUR,PROD001,Support Package,processing,bank_transfer,Europe,Note G,1,Type C
+TRX877,CUST877,Lisa Chen,2024-13-20,99999999.99,,PROD003,Software License,cancelled,bank_transfer,APAC,Note I,62,Type C
+TRX878,CUST878,Lisa Chen,,99999999.99,JPY,PROD004,,,wire_transfer,,Note E,30,Type C
+TRX879,CUST879,,2024-13-5,0,CAD,PROD005,Premium Support,pending,wire_transfer,APAC,,68,Premium
+TRX880,CUST880,,2024-07-11,950.21,USD,PROD003,Enterprise Suite,completed,paypal,South America,Note Z,96,Premium
+TRX881,,Robert Taylor,,,GBP,PROD007,Enterprise Suite,processing,,North America,Note M,,Type D
+TRX882,,Jane Doe,2024-03-17,2791.48,CAD,PROD005,Premium Support,pending,credit_card,Europe,Note Z,24,Standard
+TRX883,CUST883,Emma Brown,2024-03-05,4882.73,EUR,PROD003,Software License,COMPLETED,,,Note M,19,Type B
+TRX884,CUST884,Mike Johnson,,99999999.99,JPY,PROD002,Data Analytics,failed,paypal,North America,Note C,81,
+TRX885,CUST885,Robert Taylor,2024-12-21,99999999.99,USD,PROD006,Software License,cancelled,,South America,Note W,68,Type C
+TRX886,CUST886,John Smith,2024-13-25,3434.59,GBP,PROD004,Enterprise Suite,processing,wire_transfer,Europe,,89,Type C
+TRX887,CUST887,Jane Doe,2024-03-04,872.48,GBP,PROD005,API Access,processing,credit card,Asia,Note Y,54,Type D
+TRX888,CUST888,John Smith,2024-13-16,abc123,USD,PROD004,Software License,cancelled,bank_transfer,North America,,45,
+TRX889,CUST889,Robert Taylor,17/3/2024,abc123,USD,PROD007,Premium Support,COMPLETED,bank_transfer,APAC,Note P,27,Standard
+TRX890,CUST890,Lisa Chen,2024-13-1,99999999.99,CAD,PROD002,Premium Support,COMPLETED,wire_transfer,APAC,,19,Type C
+TRX891,CUST891,David Lee,18/2/2024,0,AUD,PROD003,API Access,COMPLETED,credit_card,APAC,,64,Type A
+TRX892,CUST892,Emma Brown,5/7/2024,-3436.44,EUR,PROD002,Software License,failed,wire_transfer,North America,Note D,94,Type B
+TRX893,CUST893,Mike Johnson,6/7/2024,abc123,EUR,PROD004,Software License,failed,debit_card,,Note W,,Type B
+TRX894,CUST894,Jane Doe,2024-13-25,abc123,JPY,PROD001,Data Analytics,cancelled,,Asia,Note X,32,Standard
+TRX895,CUST895,Lisa Chen,,4635.53,AUD,PROD005,Support Package,pending,credit card,Europe,Note F,63,Type A
+TRX896,CUST896,David Lee,2024-11-18,,JPY,,Enterprise Suite,failed,wire_transfer,South America,Note D,14,Type C
+TRX897,CUST897,Sarah Williams,2024-13-21,,,PROD006,Software License,failed,,South America,Note I,98,Standard
+TRX898,CUST898,Sarah Williams,2024-06-22,1118.19,AUD,PROD003,Data Analytics,pending,,North America,,88,Premium
+TRX899,CUST899,Robert Taylor,2024-03-15,-3020.78,USD,PROD002,Software License,COMPLETED,bank_transfer,APAC,Note P,78,Standard
+TRX900,CUST900,Sarah Williams,2024-09-19,-2608.69,CAD,PROD001,API Access,processing,credit_card,Europe,Note G,3,
+TRX901,CUST901,John Smith,,0,USD,,API Access,failed,credit card,North America,Note V,96,Standard
+TRX902,CUST902,Emma Brown,,0,JPY,PROD003,Support Package,,,APAC,Note T,96,Standard
+TRX903,CUST903,Lisa Chen,5/7/2024,0,,PROD004,Support Package,COMPLETED,debit_card,Europe,Note J,49,
+TRX904,CUST904,Robert Taylor,2024-07-24,-1899.71,AUD,PROD003,Premium Support,completed,bank_transfer,North America,Note V,3,Type B
+TRX905,,Lisa Chen,6/5/2024,99999999.99,,PROD001,API Access,failed,paypal,Asia,Note U,42,Premium
+TRX906,CUST906,David Lee,17/10/2024,99999999.99,USD,PROD003,Software License,pending,credit_card,,Note O,,Type B
+TRX907,CUST907,,9/9/2024,0,EUR,PROD002,Support Package,cancelled,,Africa,Note Z,,Premium
+TRX908,CUST908,Mike Johnson,,0,JPY,PROD004,Cloud Storage,completed,wire_transfer,Asia,Note G,17,Standard
+TRX909,CUST909,Sarah Williams,2024-05-05,1170.22,JPY,PROD002,Software License,processing,debit_card,Africa,Note F,26,Premium
+TRX910,CUST910,Sarah Williams,2024-13-24,3676.23,GBP,PROD004,Software License,cancelled,credit card,North America,Note Z,94,Type C
+TRX911,CUST911,,2024-13-3,-3835.88,GBP,,Enterprise Suite,pending,credit card,North America,Note I,34,Type D
+TRX912,CUST912,Mike Johnson,,,AUD,PROD004,Enterprise Suite,COMPLETED,paypal,Europe,Note Q,19,Type A
+TRX913,CUST913,John Smith,2024-01-28,0,GBP,PROD003,Premium Support,,paypal,APAC,Note C,58,Premium
+TRX914,CUST914,Jane Doe,,-2646.71,USD,PROD002,,completed,bank_transfer,Africa,Note N,88,Type C
+TRX915,CUST915,Lisa Chen,2024-07-09,,CAD,PROD003,Cloud Storage,failed,,South America,Note H,97,Premium
+TRX916,CUST916,Jane Doe,2024-13-5,1890.76,EUR,PROD007,Software License,,,Asia,,14,Type A
+TRX917,CUST917,Jane Doe,2024-05-05,99999999.99,,PROD005,Cloud Storage,completed,credit_card,Europe,Note K,87,Type C
+TRX918,CUST918,Sarah Williams,,,JPY,,Software License,,,South America,Note J,45,Premium
+TRX919,CUST919,John Smith,,0,AUD,PROD002,Software License,COMPLETED,paypal,South America,Note K,65,Type A
+TRX920,CUST920,David Lee,2024-09-15,abc123,AUD,PROD007,Support Package,failed,credit card,South America,Note M,,Type A
+TRX672,CUST921,Sarah Williams,2024-13-13,0,,PROD001,Data Analytics,processing,paypal,Europe,Note J,57,
+TRX922,CUST922,Lisa Chen,18/1/2024,abc123,GBP,PROD004,API Access,pending,wire_transfer,,Note U,62,Premium
+TRX923,CUST923,David Lee,2024-13-5,1856.14,USD,PROD001,Enterprise Suite,processing,credit_card,Europe,Note J,97,Type C
+TRX924,CUST924,,,,EUR,,Data Analytics,COMPLETED,debit_card,Asia,Note N,12,
+TRX925,CUST925,,,abc123,CAD,PROD003,,completed,,APAC,Note V,70,Type D
+TRX926,CUST926,Emma Brown,,99999999.99,AUD,PROD004,Data Analytics,processing,wire_transfer,,Note E,1,Standard
+TRX927,CUST927,Sarah Williams,2024-13-18,-4379.27,JPY,PROD007,Cloud Storage,COMPLETED,debit_card,Asia,Note A,25,Type C
+TRX928,CUST928,John Smith,15/10/2024,,EUR,PROD005,API Access,COMPLETED,credit_card,APAC,Note B,29,Type A
+TRX929,CUST929,John Smith,2024-09-25,-2307.5,EUR,PROD002,,completed,credit_card,APAC,Note D,35,Type B
+TRX930,CUST930,Robert Taylor,2024-01-19,0,JPY,,API Access,COMPLETED,bank_transfer,Africa,Note B,3,Standard
+TRX931,CUST931,John Smith,4/10/2024,abc123,JPY,PROD002,Cloud Storage,COMPLETED,,APAC,Note Z,51,Type D
+TRX932,CUST932,John Smith,2024-05-23,abc123,USD,PROD002,Premium Support,cancelled,bank_transfer,APAC,Note E,53,Standard
+TRX933,CUST933,Jane Doe,2024-06-22,0,EUR,,Data Analytics,pending,credit_card,,,86,Type A
+TRX934,CUST934,Sarah Williams,2024-12-25,99999999.99,EUR,PROD007,Enterprise Suite,failed,,Asia,,88,Premium
+TRX935,CUST935,Lisa Chen,,0,EUR,PROD006,API Access,pending,paypal,North America,Note L,74,
+TRX936,CUST936,Emma Brown,2024-10-17,0,,PROD007,Support Package,failed,bank_transfer,,Note P,59,Type B
+TRX937,CUST937,Sarah Williams,2024-09-02,0,JPY,PROD001,Cloud Storage,cancelled,,South America,Note X,,Type B
+TRX938,CUST938,John Smith,3/2/2024,0,EUR,PROD004,Premium Support,,paypal,Europe,,74,
+TRX939,CUST939,Emma Brown,,,,PROD007,,completed,debit_card,South America,Note Z,78,Standard
+TRX940,CUST940,John Smith,,99999999.99,JPY,,Data Analytics,processing,bank_transfer,North America,Note W,42,
+TRX941,CUST941,John Smith,2024-03-05,-3935.42,,PROD003,Enterprise Suite,completed,credit_card,North America,,49,Type A
+TRX942,CUST942,,2024-13-18,4205.81,JPY,PROD007,Data Analytics,pending,bank_transfer,North America,Note D,,Type B
+TRX943,CUST943,Emma Brown,2024-13-16,abc123,AUD,PROD003,Premium Support,processing,paypal,South America,Note O,19,Type B
+TRX944,CUST944,Jane Doe,11/4/2024,279.7,CAD,PROD007,Data Analytics,processing,wire_transfer,North America,Note M,42,Type B
+TRX945,CUST945,Jane Doe,2024-03-26,99999999.99,GBP,,,,,South America,Note C,,Type B
+TRX946,CUST946,Mike Johnson,2024-03-21,99999999.99,,PROD001,Data Analytics,pending,paypal,North America,Note Y,61,
+TRX947,CUST947,Jane Doe,2024-06-26,0,JPY,PROD003,Software License,COMPLETED,wire_transfer,,Note X,60,Type D
+TRX948,CUST948,Mike Johnson,2024-12-21,-4595.53,CAD,PROD004,API Access,completed,credit_card,,Note R,51,Type B
+TRX949,CUST949,,,519.33,JPY,,Support Package,COMPLETED,credit_card,APAC,,25,Type C
+TRX950,CUST950,Robert Taylor,,3698.21,JPY,PROD006,Software License,processing,debit_card,South America,Note Z,,Premium
+TRX951,CUST951,David Lee,,,AUD,PROD003,Enterprise Suite,cancelled,,Asia,Note G,11,Type B
+TRX407,CUST952,Mike Johnson,26/11/2024,,USD,PROD007,,COMPLETED,bank_transfer,,Note W,28,Type B
+TRX953,CUST953,Sarah Williams,,,EUR,PROD001,Support Package,COMPLETED,paypal,Africa,,2,Type B
+TRX954,CUST954,Sarah Williams,2024-05-07,-1089.84,GBP,PROD007,Enterprise Suite,cancelled,paypal,North America,,21,Premium
+TRX955,CUST955,Mike Johnson,24/11/2024,,,PROD005,,,paypal,,Note Z,83,Premium
+TRX956,CUST956,Jane Doe,2/6/2024,-4807.65,EUR,PROD004,Premium Support,completed,wire_transfer,APAC,,71,Type B
+TRX957,CUST957,Sarah Williams,2024-13-21,-199.6,,PROD005,Data Analytics,cancelled,paypal,Europe,Note S,,Type D
+TRX958,CUST958,Lisa Chen,,0,AUD,PROD003,Premium Support,completed,debit_card,Europe,Note V,,Type D
+TRX959,CUST959,Lisa Chen,24/9/2024,99999999.99,GBP,PROD001,,,,South America,Note D,49,Type B
+TRX960,CUST960,David Lee,,4133.96,GBP,PROD005,Software License,completed,credit card,,Note C,34,Premium
+TRX961,CUST961,Emma Brown,18/6/2024,-4852.66,CAD,PROD005,Enterprise Suite,pending,paypal,Africa,Note D,2,Standard
+TRX962,CUST962,Emma Brown,2024-13-10,0,,PROD005,Cloud Storage,COMPLETED,bank_transfer,APAC,Note W,70,Type A
+TRX077,CUST963,John Smith,2024-13-21,abc123,CAD,PROD003,API Access,failed,debit_card,,Note A,1,Type C
+TRX964,CUST964,Sarah Williams,12/4/2024,4599.44,GBP,PROD001,Cloud Storage,pending,debit_card,Europe,Note V,31,Type A
+TRX965,CUST965,John Smith,2024-09-15,-222.72,AUD,PROD005,Cloud Storage,COMPLETED,,APAC,,27,
+TRX966,CUST966,Sarah Williams,2024-13-14,abc123,USD,,Data Analytics,,credit_card,Asia,,47,Standard
+TRX967,CUST967,Sarah Williams,2024-10-10,1210.46,GBP,PROD006,Enterprise Suite,cancelled,bank_transfer,Africa,Note B,4,Type C
+TRX968,CUST968,Mike Johnson,2/1/2024,abc123,GBP,PROD006,Cloud Storage,COMPLETED,paypal,Europe,Note N,6,Type B
+TRX969,CUST969,,2024-11-17,0,EUR,PROD007,Software License,processing,debit_card,Europe,Note I,8,Type A
+TRX970,CUST970,Emma Brown,2024-13-24,abc123,GBP,PROD003,,COMPLETED,credit_card,Africa,Note Y,25,
+TRX971,CUST971,Jane Doe,2024-13-2,587.88,USD,PROD003,Enterprise Suite,cancelled,credit card,South America,Note S,82,Type C
+TRX972,CUST972,Robert Taylor,2024-13-11,abc123,AUD,PROD006,Cloud Storage,completed,credit_card,South America,Note F,48,Premium
+TRX973,,,22/12/2024,3582.61,,PROD001,Cloud Storage,processing,paypal,North America,Note C,22,Type A
+TRX974,,John Smith,7/11/2024,99999999.99,USD,PROD001,,failed,debit_card,,Note I,,Type D
+TRX230,CUST975,,2024-13-6,99999999.99,AUD,PROD004,,failed,credit_card,Africa,Note C,2,Premium
+TRX976,CUST976,Mike Johnson,,3746.82,,,Data Analytics,completed,debit_card,Asia,Note H,,Type C
+TRX977,CUST977,John Smith,12/6/2024,abc123,JPY,PROD007,Cloud Storage,,bank_transfer,,Note L,1,Standard
+TRX978,CUST978,Jane Doe,2024-06-25,abc123,CAD,PROD001,Enterprise Suite,COMPLETED,,South America,Note X,,Type D
+TRX979,CUST979,Emma Brown,2024-13-10,99999999.99,AUD,,,completed,debit_card,Africa,,80,Standard
+TRX980,CUST980,Sarah Williams,2024-07-18,-2021.15,GBP,PROD003,API Access,COMPLETED,credit_card,Africa,Note B,,Type C
+TRX981,CUST981,Emma Brown,11/4/2024,,USD,,Premium Support,cancelled,credit_card,Africa,Note S,,Standard
+TRX982,CUST982,Mike Johnson,2024-13-22,0,GBP,PROD001,Support Package,failed,wire_transfer,,Note U,36,
+TRX983,CUST983,Emma Brown,2024-02-17,,JPY,PROD006,Software License,COMPLETED,credit card,Africa,Note X,47,Premium
+TRX984,CUST984,David Lee,17/7/2024,-3509.58,CAD,PROD005,Premium Support,COMPLETED,paypal,,Note Z,64,Type D
+TRX985,CUST985,Sarah Williams,2024-13-20,-2076.7,USD,PROD002,Cloud Storage,pending,bank_transfer,South America,Note E,12,Type C
+TRX986,CUST986,Mike Johnson,,2852.09,EUR,PROD007,API Access,processing,wire_transfer,Asia,Note X,16,
+TRX987,CUST987,Robert Taylor,2024-13-28,,CAD,PROD002,Premium Support,pending,credit card,North America,Note B,40,Type C
+TRX988,CUST988,,2024-06-23,0,AUD,PROD006,API Access,completed,bank_transfer,,Note N,84,Premium
+TRX989,CUST989,Emma Brown,11/10/2024,0,USD,PROD003,,processing,wire_transfer,Europe,Note B,70,Premium
+TRX990,CUST990,Sarah Williams,2024-13-23,0,JPY,,Data Analytics,processing,,South America,,66,Type A
+TRX991,CUST991,Mike Johnson,2024-03-20,0,,PROD003,,cancelled,wire_transfer,South America,Note K,85,
+TRX992,CUST992,,2024-13-25,-2971.97,CAD,PROD003,,cancelled,bank_transfer,North America,Note O,81,Type A
+TRX993,CUST993,Emma Brown,,,,,,pending,bank_transfer,Asia,Note S,71,Standard
+TRX994,CUST994,John Smith,2024-13-13,abc123,,PROD001,Data Analytics,cancelled,paypal,North America,Note S,99,Premium
+TRX995,CUST995,,9/3/2024,0,USD,PROD001,API Access,cancelled,credit card,Asia,Note P,,Type C
+TRX996,CUST996,Jane Doe,20/1/2024,99999999.99,JPY,PROD002,API Access,pending,bank_transfer,Europe,Note Y,35,Type C
+TRX997,CUST997,Lisa Chen,16/1/2024,0,AUD,PROD007,Support Package,processing,bank_transfer,Africa,Note H,87,Type C
+TRX998,CUST998,David Lee,1/10/2024,99999999.99,,,API Access,processing,wire_transfer,South America,Note R,90,Type D
+TRX999,CUST999,Mike Johnson,2024-13-24,,EUR,,Data Analytics,pending,credit_card,Asia,Note R,86,Type A
+TRX1000,CUST1000,David Lee,2024-10-25,abc123,JPY,,Premium Support,failed,paypal,,Note I,47,Premium
