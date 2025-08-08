@@ -32,7 +32,7 @@ Perform data ingestion, validation, reconciliation, reporting, and archiving usi
 - **Process**: Compare data between CRM and ERP systems using SQL queries and ADF
 - **Matching Logic**: 
   - Primary match on `transaction_id`
-  - Secondary match on `customer_id` + `amount` + `date`
+  - Secondary match on `customer_id` + `amount`
 - **Output**: Store reconciliation results in `reconciliation_results` table
 - **Categories**: Matched, Unmatched CRM, Unmatched ERP, Amount Discrepancies
 
